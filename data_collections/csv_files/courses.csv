@@ -1,0 +1,52 @@
+﻿Course_ID,Group_ID,Course_Name
+C001,G001,B.A. (History)
+C002,G001,B.A. (Political Science)
+C003,G001,B.A. (Economics)
+C004,G001,B.Com
+C005,G001,B.Com (Honours)
+C006,G001,BBA
+C007,G001,BMS
+C008,G001,Integrated Law (BA LLB)
+C009,G001,Bachelor of Social Work (BSW)
+C010,G001,Bachelor of Public Administration (BPA)
+C011,G001,B.A. International Relations
+C012,G001,BJMC (Journalism & Mass Communication)
+C013,G001,Hotel Management (BHM)
+C014,G001,Travel & Tourism
+C015,G001,Fashion Design
+C016,G001,Graphic Design
+C017,G001,Interior Design
+C018,G001,Fine Arts
+C019,G001,Chartered Accountancy (CA)
+C020,G001,Cost & Management Accounting (CMA)
+C021,G001,Company Secretary (CS)
+C022,G001,Digital Marketing Certification
+C023,G001,Event Management
+C024,G001,Heritage Conservation
+C025,G001,Museology
+Course_ID,Group_ID,Course_Name
+B001,G002,MBBS (Bachelor of Medicine and Bachelor of Surgery)
+B002,G002,BDS (Bachelor of Dental Surgery)
+B003,G002,BAMS (Bachelor of Ayurvedic Medicine and Surgery)
+B004,G002,BHMS (Bachelor of Homeopathic Medicine and Surgery)
+B005,G002,BUMS (Bachelor of Unani Medicine and Surgery)
+B006,G002,B.Sc. Nursing
+B007,G002,Bachelor of Pharmacy (B.Pharm)
+B008,G002,Pharm.D (Doctor of Pharmacy)
+B009,G002,Bachelor of Physiotherapy (BPT)
+B010,G002,B.Sc. Biotechnology
+B011,G002,B.Sc. Microbiology
+B012,G002,B.Sc. Biochemistry
+B013,G002,B.Sc. Genetics
+B014,G002,B.Sc. Zoology
+B015,G002,B.Sc. Botany
+B016,G002,B.Sc. Agriculture
+B017,G002,B.Sc. Horticulture
+B018,G002,B.V.Sc. & A.H. (Veterinary Science & Animal Husbandry)
+B019,G002,B.Sc. Forensic Science
+B020,G002,B.Sc. Food Technology
+B021,G002,B.Sc. Nutrition & Dietetics
+B022,G002,B.Sc. Medical Laboratory Technology (MLT)
+B023,G002,B.Sc. Radiology & Imaging Technology
+B024,G002,B.Sc. Operation Theatre Technology (OTT)
+B025,G002,B.Sc. Optometry

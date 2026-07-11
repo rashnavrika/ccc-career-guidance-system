@@ -1,0 +1,577 @@
+﻿Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ001,C001,B.A. (History),Archaeologist,Ministry of Culture,Archaeological Survey of India (ASI),ASI/UPSC Recruitment,Bachelor's Degree,"₹44,900/month"
+GJ002,C001,B.A. (History),Museum Curator,Ministry of Culture,National Museums,Recruitment Notification,Bachelor's/Master's,"₹44,900/month"
+GJ003,C001,B.A. (History),Archivist,Ministry of Culture,National Archives of India,Recruitment Notification,Bachelor's/Master's,"₹35,400/month"
+GJ004,C001,B.A. (History),Heritage Officer,Ministry of Culture,State Archaeology Departments,State PSC,Bachelor's Degree,"₹44,900/month"
+GJ005,C001,B.A. (History),Assistant Archaeologist,Ministry of Culture,ASI,Recruitment Notification,Bachelor's/Master's,"₹44,900/month"
+GJ006,C001,B.A. (History),Civil Services Officer (IAS/IPS/IFS/IRS),Government of India,Various Ministries,UPSC CSE,Graduation,As per Pay Level 10
+GJ007,C001,B.A. (History),State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ008,C001,B.A. (History),Lecturer (History),Ministry of Education,Government Colleges,UGC NET,Master's + NET,"₹57,700/month"
+GJ009,C001,B.A. (History),School Teacher,State Education Department,Government Schools,TET/TRT,B.Ed + Eligibility,"₹44,900/month"
+GJ010,C001,B.A. (History),Tourism Officer,Ministry of Tourism,Tourism Department,UPSC/State PSC,Graduation,"₹44,900/month"
+,,,,,,,,
+,,,,,,,,
+C002 - B.A. (Political Science),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ011,C002,B.A. (Political Science),Civil Services Officer (IAS/IPS/IFS/IRS),Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ012,C002,B.A. (Political Science),State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ013,C002,B.A. (Political Science),Assistant Section Officer,Government of India,Central Secretariat,SSC CGL,Graduation,"₹44,900/month"
+GJ014,C002,B.A. (Political Science),Public Relations Officer,State Government,Information Department,State PSC,Graduation,"₹44,900/month"
+GJ015,C002,B.A. (Political Science),Lecturer (Political Science),Ministry of Education,Government Colleges,UGC NET,Master's + NET,"₹57,700/month"
+GJ016,C002,B.A. (Political Science),School Teacher,State Education Department,Government Schools,TET/TRT,B.Ed,"₹44,900/month"
+GJ017,C002,B.A. (Political Science),Election Officer,Election Commission of India,Election Commission,UPSC/SSC/PSC,Graduation,Government Pay Scale
+GJ018,C002,B.A. (Political Science),Policy Research Officer,NITI Aayog,Government Think Tanks,Recruitment,Graduation/Master's,"₹56,100/month"
+,,,,,,,,
+,,,,,,,,
+C003 - B.A. (Economics),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ019,C003,B.A. (Economics),Indian Economic Service Officer,Ministry of Finance,Department of Economic Affairs,UPSC IES,Post Graduation,"₹56,100/month"
+GJ020,C003,B.A. (Economics),RBI Grade B Officer,Reserve Bank of India,RBI,RBI Grade B Exam,Graduation/Post Graduation,"₹55,200/month"
+GJ021,C003,B.A. (Economics),NABARD Grade A Officer,NABARD,NABARD,NABARD Exam,Graduation,"₹44,500/month"
+GJ022,C003,B.A. (Economics),Statistical Investigator,Ministry of Statistics,MOSPI,SSC CGL,Graduation,"₹35,400/month"
+GJ023,C003,B.A. (Economics),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ024,C003,B.A. (Economics),State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ025,C003,B.A. (Economics),Lecturer (Economics),Ministry of Education,Government Colleges,UGC NET,Master's + NET,"₹57,700/month"
+GJ026,C003,B.A. (Economics),Economic Investigator,Ministry of Statistics,Government Departments,SSC/Recruitment,Graduation,"₹35,400/month"
+,,,,,,,,
+,,,,,,,,
+C004 - B.Com,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ027,C004,B.Com,Income Tax Inspector,Ministry of Finance,Income Tax Department,SSC CGL,Graduation,"₹44,900/month"
+GJ028,C004,B.Com,GST Inspector,Ministry of Finance,CBIC,SSC CGL,Graduation,"₹44,900/month"
+GJ029,C004,B.Com,Auditor,Comptroller and Auditor General (CAG),CAG,SSC CGL,Graduation,"₹44,900/month"
+GJ030,C004,B.Com,Accountant,Ministry of Defence,Defence Accounts Department,SSC CGL,Graduation,"₹35,400/month"
+GJ031,C004,B.Com,Assistant Audit Officer,CAG,Audit Department,SSC CGL,Graduation,"₹47,600/month"
+GJ032,C004,B.Com,RBI Assistant,Reserve Bank of India,RBI,RBI Assistant Exam,Graduation,"₹35,000+/month"
+GJ033,C004,B.Com,SBI Probationary Officer,Ministry of Finance,State Bank of India,SBI PO,Graduation,"₹48,000+/month"
+GJ034,C004,B.Com,IBPS Probationary Officer,Public Sector Banks,Various Banks,IBPS PO,Graduation,"₹52,000+/month"
+GJ035,C004,B.Com,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+C005 - B.Com (Honours),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ036,C005,B.Com (Honours),Income Tax Inspector,Ministry of Finance,Income Tax Department,SSC CGL,Graduation,"₹44,900/month"
+GJ037,C005,B.Com (Honours),GST Inspector,Ministry of Finance,CBIC,SSC CGL,Graduation,"₹44,900/month"
+GJ038,C005,B.Com (Honours),Assistant Audit Officer,CAG,Audit Department,SSC CGL,Graduation,"₹47,600/month"
+GJ039,C005,B.Com (Honours),Auditor,CAG,Audit Department,SSC CGL,Graduation,"₹44,900/month"
+GJ040,C005,B.Com (Honours),RBI Grade B Officer,Reserve Bank of India,RBI,RBI Grade B Exam,Graduation/Post Graduation,"₹55,200/month"
+GJ041,C005,B.Com (Honours),SBI Probationary Officer,Ministry of Finance,State Bank of India,SBI PO,Graduation,"₹48,000+/month"
+GJ042,C005,B.Com (Honours),IBPS Probationary Officer,Public Sector Banks,Various Banks,IBPS PO,Graduation,"₹52,000+/month"
+GJ043,C005,B.Com (Honours),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,
+,,,,,,,,
+C006 – BBA,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ044,C006,BBA,Probationary Officer (PO),Ministry of Finance,Public Sector Banks,IBPS PO / SBI PO,Graduation,"₹52,000/month"
+GJ045,C006,BBA,Bank Clerk,Ministry of Finance,Public Sector Banks,IBPS Clerk,Graduation,"₹35,000/month"
+GJ046,C006,BBA,Assistant Section Officer,Government of India,Central Secretariat,SSC CGL,Graduation,"₹44,900/month"
+GJ047,C006,BBA,Administrative Officer,Various Ministries,Central Government Departments,SSC CGL / UPSC,Graduation,"₹44,900/month"
+GJ048,C006,BBA,Civil Services Officer (IAS/IPS/IFS/IRS),Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ049,C006,BBA,State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ050,C006,BBA,EPFO Enforcement Officer,Ministry of Labour & Employment,Employees' Provident Fund Organisation,UPSC EPFO,Graduation,"₹47,600/month"
+GJ051,C006,BBA,Insurance Administrative Officer,Ministry of Finance,LIC/GIC,LIC AAO,Graduation,"₹53,000/month"
+,,,,,,,,
+,,,,,,,,
+C007 – BMS (Bachelor of Management Studies),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ052,C007,BMS,Bank Probationary Officer,Ministry of Finance,Public Sector Banks,IBPS PO,Graduation,"₹52,000/month"
+GJ053,C007,BMS,Administrative Officer,Government of India,Various Ministries,SSC CGL,Graduation,"₹44,900/month"
+GJ054,C007,BMS,Assistant Section Officer,Government of India,Central Secretariat,SSC CGL,Graduation,"₹44,900/month"
+GJ055,C007,BMS,EPFO Enforcement Officer,Ministry of Labour & Employment,EPFO,UPSC EPFO,Graduation,"₹47,600/month"
+GJ056,C007,BMS,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ057,C007,BMS,State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ058,C007,BMS,Insurance Administrative Officer,Ministry of Finance,LIC/GIC,LIC AAO,Graduation,"₹53,000/month"
+,,,,,,,,
+,,,,,,,,
+C008 – Integrated Law (BA LLB),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ059,C008,Integrated Law (BA LLB),Civil Judge,Ministry of Law & Justice,Judiciary,Judicial Services Exam,Law Degree,"₹77,840/month"
+GJ060,C008,Integrated Law (BA LLB),Public Prosecutor,State Government,Law Department,State Recruitment,Law Degree,"₹56,100/month"
+GJ061,C008,Integrated Law (BA LLB),Legal Officer,Ministry of Law & Justice,Government Departments,Recruitment,Law Degree,"₹56,100/month"
+GJ062,C008,Integrated Law (BA LLB),Assistant Public Prosecutor,State Government,Prosecution Department,State PSC,Law Degree,"₹44,900/month"
+GJ063,C008,Integrated Law (BA LLB),Law Officer,Public Sector Undertakings,PSU Legal Departments,Recruitment,Law Degree,"₹60,000/month"
+GJ064,C008,Integrated Law (BA LLB),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ065,C008,Integrated Law (BA LLB),State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ066,C008,Integrated Law (BA LLB),Judge (After Experience),Judiciary,High Court/Subordinate Courts,Judicial Promotion,Law Degree,As per Judicial Pay Scale
+,,,,,,,,
+,,,,,,,,
+C009 – Bachelor of Social Work (BSW),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ067,C009,Bachelor of Social Work (BSW),Child Development Project Officer (CDPO),Ministry of Women & Child Development,ICDS,State PSC,Graduation,"₹44,900/month"
+GJ068,C009,Bachelor of Social Work (BSW),Welfare Officer,Ministry of Social Justice & Empowerment,Social Welfare Department,State PSC,Graduation,"₹44,900/month"
+GJ069,C009,Bachelor of Social Work (BSW),Probation Officer,Ministry of Home Affairs,Prison Department,State PSC,Graduation,"₹44,900/month"
+GJ070,C009,Bachelor of Social Work (BSW),Rehabilitation Officer,Ministry of Social Justice & Empowerment,Rehabilitation Department,Recruitment,Graduation,"₹44,900/month"
+GJ071,C009,Bachelor of Social Work (BSW),Social Welfare Officer,State Government,Social Welfare Department,State PSC,Graduation,"₹44,900/month"
+GJ072,C009,Bachelor of Social Work (BSW),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ073,C009,Bachelor of Social Work (BSW),State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+,,,,,,,,
+,,,,,,,,
+C010 – Bachelor of Public Administration (BPA),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ074,C010,Bachelor of Public Administration (BPA),Administrative Officer,Government of India,Various Ministries,SSC CGL,Graduation,"₹44,900/month"
+GJ075,C010,Bachelor of Public Administration (BPA),Civil Services Officer (IAS/IPS/IFS/IRS),Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ076,C010,Bachelor of Public Administration (BPA),State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ077,C010,Bachelor of Public Administration (BPA),Block Development Officer (BDO),Ministry of Rural Development,Rural Development Department,State PSC,Graduation,"₹47,600/month"
+GJ078,C010,Bachelor of Public Administration (BPA),Municipal Administrative Officer,State Government,Municipal Administration,State PSC,Graduation,"₹44,900/month"
+GJ079,C010,Bachelor of Public Administration (BPA),Panchayat Development Officer,Ministry of Panchayati Raj,Panchayat Department,State PSC,Graduation,"₹35,400/month"
+GJ080,C010,Bachelor of Public Administration (BPA),Assistant Section Officer,Government of India,Central Secretariat,SSC CGL,Graduation,"₹44,900/month"
+GJ081,C010,Bachelor of Public Administration (BPA),Policy Officer,NITI Aayog,Government Think Tanks,Recruitment,Graduation/Master's,"₹56,100/month"
+C011 – B.A. International Relations,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ082,C011,B.A. International Relations,Indian Foreign Service (IFS) Officer,Ministry of External Affairs,Indian Foreign Service,UPSC CSE,Graduation,Pay Level 10
+GJ083,C011,B.A. International Relations,Civil Services Officer (IAS/IPS/IRS),Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ084,C011,B.A. International Relations,State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+GJ085,C011,B.A. International Relations,Research Officer,Ministry of External Affairs,Policy & Research Division,Recruitment,Graduation/Master's,"₹56,100/month"
+GJ086,C011,B.A. International Relations,Intelligence Officer,Ministry of Home Affairs,Intelligence Bureau (IB),IB ACIO Exam,Graduation,"₹44,900/month"
+GJ087,C011,B.A. International Relations,Assistant Section Officer,Ministry of External Affairs,Central Secretariat,SSC CGL,Graduation,"₹44,900/month"
+GJ088,C011,B.A. International Relations,Lecturer,Ministry of Education,Government Colleges,UGC NET,Master's + NET,"₹57,700/month"
+,,,,,,,,
+,,,,,,,,
+C012 – BJMC (Journalism & Mass Communication),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ089,C012,BJMC,Information Officer,Ministry of Information & Broadcasting,Press Information Bureau (PIB),UPSC/SSC/Recruitment,Graduation,"₹44,900/month"
+GJ090,C012,BJMC,Public Relations Officer,Ministry of Information & Broadcasting,Government Departments,Recruitment,Graduation,"₹44,900/month"
+GJ091,C012,BJMC,Programme Executive,Ministry of Information & Broadcasting,All India Radio (AIR),Recruitment,Graduation,"₹44,900/month"
+GJ092,C012,BJMC,Programme Executive,Ministry of Information & Broadcasting,Doordarshan,Recruitment,Graduation,"₹44,900/month"
+GJ093,C012,BJMC,Content Officer,Ministry of Information & Broadcasting,Digital Media Wing,Recruitment,Graduation,"₹44,900/month"
+GJ094,C012,BJMC,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ095,C012,BJMC,State Information Officer,State Government,Information & Public Relations Department,State PSC,Graduation,State Pay Scale
+,,,,,,,,
+,,,,,,,,
+C013 – Hotel Management (BHM),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ096,C013,Hotel Management (BHM),Hotel Manager,Ministry of Tourism,India Tourism Development Corporation (ITDC),Recruitment,Graduation,"₹50,000/month"
+GJ097,C013,Hotel Management (BHM),Hospitality Officer,Ministry of Tourism,Government Guest Houses,Recruitment,Graduation,"₹44,900/month"
+GJ098,C013,Hotel Management (BHM),Catering Officer,Ministry of Railways,Indian Railways Catering & Tourism Corporation (IRCTC),Recruitment,Graduation,"₹44,900/month"
+GJ099,C013,Hotel Management (BHM),Tourism Officer,Ministry of Tourism,Tourism Department,UPSC/State PSC,Graduation,"₹44,900/month"
+GJ100,C013,Hotel Management (BHM),Food Safety Officer*,Ministry of Health & Family Welfare,Food Safety Department,State Recruitment,Additional qualifications may be required,"₹44,900/month"
+GJ101,C013,Hotel Management (BHM),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+Note: Food Safety Officer eligibility varies by state and often requires specific science/food-related qualifications. You may mention this in your project notes.,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+C014 – Travel & Tourism,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ102,C014,Travel & Tourism,Tourism Officer,Ministry of Tourism,Department of Tourism,UPSC/State PSC,Graduation,"₹44,900/month"
+GJ103,C014,Travel & Tourism,Tourist Information Officer,Ministry of Tourism,India Tourism Offices,Recruitment,Graduation,"₹35,400/month"
+GJ104,C014,Travel & Tourism,Assistant Tourism Officer,State Government,Tourism Department,State PSC,Graduation,"₹35,400/month"
+GJ105,C014,Travel & Tourism,IRCTC Tourism Executive,Ministry of Railways,IRCTC,Recruitment,Graduation,"₹40,000/month"
+GJ106,C014,Travel & Tourism,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ107,C014,Travel & Tourism,State Civil Services Officer,State Government,Various Departments,State PSC,Graduation,State Pay Scale
+,,,,,,,,
+,,,,,,,,
+C015 – Fashion Design,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ108,C015,Fashion Design,Textile Designer,Ministry of Textiles,National Textile Corporation,Recruitment,Graduation,"₹44,900/month"
+GJ109,C015,Fashion Design,Handloom Development Officer,Ministry of Textiles,Development Commissioner (Handlooms),Recruitment,Graduation,"₹44,900/month"
+GJ110,C015,Fashion Design,Design Officer,Ministry of Textiles,Government Textile Organizations,Recruitment,Graduation,"₹44,900/month"
+GJ111,C015,Fashion Design,Assistant Director (Textiles),Ministry of Textiles,Textile Department,UPSC/Recruitment,Graduation,"₹56,100/month"
+GJ112,C015,Fashion Design,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+GJ113,C015,Fashion Design,State Handloom Officer,State Government,Handloom & Textiles Department,State PSC,Graduation,State Pay Scale
+C016 – Graphic Design,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ114,C016,Graphic Design,Graphic Designer,Ministry of Information & Broadcasting,Press Information Bureau (PIB),Recruitment,Graduation,"₹35,400/month"
+GJ115,C016,Graphic Design,Visual Designer,Ministry of Electronics & IT,Digital India,Recruitment,Graduation,"₹44,900/month"
+GJ116,C016,Graphic Design,Multimedia Designer,Ministry of Information & Broadcasting,Doordarshan,Recruitment,Graduation,"₹44,900/month"
+GJ117,C016,Graphic Design,Creative Designer,Ministry of Culture,National Museum,Recruitment,Graduation,"₹35,400/month"
+GJ118,C016,Graphic Design,Assistant Designer,Ministry of Textiles,National Institute of Fashion Technology (NIFT),Recruitment,Graduation,"₹44,900/month"
+GJ119,C016,Graphic Design,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+C017 – Interior Design,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ120,C017,Interior Design,Interior Designer,Ministry of Housing & Urban Affairs,CPWD,Recruitment,Graduation,"₹44,900/month"
+GJ121,C017,Interior Design,Design Officer,Ministry of Housing & Urban Affairs,Government Building Projects,Recruitment,Graduation,"₹44,900/month"
+GJ122,C017,Interior Design,Project Designer,Ministry of Culture,Museums & Cultural Centers,Recruitment,Graduation,"₹44,900/month"
+GJ123,C017,Interior Design,Assistant Architect*,Ministry of Housing & Urban Affairs,CPWD,Recruitment,Additional architectural qualifications required,"₹56,100/month"
+GJ124,C017,Interior Design,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+Note: Assistant Architect generally requires a recognized Architecture degree and registration. Keep this note in your project.,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+C018 – Fine Arts,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ125,C018,Fine Arts,Art Teacher,Ministry of Education,Government Schools,TET/TRT,Graduation + B.Ed,"₹44,900/month"
+GJ126,C018,Fine Arts,Lecturer (Fine Arts),Ministry of Education,Government Colleges,UGC NET,Master's + NET,"₹57,700/month"
+GJ127,C018,Fine Arts,Museum Artist,Ministry of Culture,National Museum,Recruitment,Graduation,"₹35,400/month"
+GJ128,C018,Fine Arts,Art Conservator,Ministry of Culture,Archaeological Survey of India,Recruitment,Graduation,"₹44,900/month"
+GJ129,C018,Fine Arts,Exhibition Officer,Ministry of Culture,Lalit Kala Akademi,Recruitment,Graduation,"₹44,900/month"
+GJ130,C018,Fine Arts,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+C019 – Chartered Accountancy (CA),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ131,C019,Chartered Accountancy (CA),Accounts Officer,Ministry of Finance,Controller General of Accounts (CGA),Recruitment,CA Qualified,"₹56,100/month"
+GJ132,C019,Chartered Accountancy (CA),Audit Officer,Comptroller and Auditor General (CAG),Indian Audit & Accounts Department,Recruitment,CA Qualified,"₹56,100/month"
+GJ133,C019,Chartered Accountancy (CA),Finance Officer,Government Departments,Various Ministries,Recruitment,CA Qualified,"₹56,100/month"
+GJ134,C019,Chartered Accountancy (CA),Income Tax Officer,Ministry of Finance,Income Tax Department,SSC CGL / UPSC,Graduation + CA Preferred,"₹44,900/month"
+GJ135,C019,Chartered Accountancy (CA),GST Officer,Ministry of Finance,Central Board of Indirect Taxes & Customs (CBIC),SSC CGL,Graduation,"₹44,900/month"
+GJ136,C019,Chartered Accountancy (CA),RBI Officer,Reserve Bank of India,RBI,RBI Recruitment,Graduation/CA,"₹55,200/month"
+GJ137,C019,Chartered Accountancy (CA),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+C020 – Cost & Management Accounting (CMA),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ138,C020,Cost & Management Accounting (CMA),Cost Accountant,Ministry of Finance,Government Departments,Recruitment,CMA Qualified,"₹56,100/month"
+GJ139,C020,Cost & Management Accounting (CMA),Finance Officer,Government of India,Various Ministries,Recruitment,CMA Qualified,"₹56,100/month"
+GJ140,C020,Cost & Management Accounting (CMA),Accounts Officer,Ministry of Finance,Controller General of Accounts,Recruitment,CMA Qualified,"₹56,100/month"
+GJ141,C020,Cost & Management Accounting (CMA),Audit Officer,Comptroller and Auditor General (CAG),Indian Audit & Accounts Department,Recruitment,CMA Qualified,"₹56,100/month"
+GJ142,C020,Cost & Management Accounting (CMA),Income Tax Inspector,Ministry of Finance,Income Tax Department,SSC CGL,Graduation,"₹44,900/month"
+GJ143,C020,Cost & Management Accounting (CMA),GST Inspector,Ministry of Finance,CBIC,SSC CGL,Graduation,"₹44,900/month"
+GJ144,C020,Cost & Management Accounting (CMA),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+C021 – Company Secretary (CS),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ145,C021,Company Secretary (CS),Company Secretary,Ministry of Corporate Affairs,Government Companies / PSUs,Recruitment,CS Qualified,"₹56,100/month"
+GJ146,C021,Company Secretary (CS),Compliance Officer,Ministry of Corporate Affairs,Public Sector Undertakings (PSUs),Recruitment,CS Qualified,"₹56,100/month"
+GJ147,C021,Company Secretary (CS),Legal & Compliance Officer,Ministry of Corporate Affairs,Government Organizations,Recruitment,CS Qualified,"₹56,100/month"
+GJ148,C021,Company Secretary (CS),Administrative Officer,Government of India,Various Ministries,SSC CGL / Recruitment,Graduation,"₹44,900/month"
+GJ149,C021,Company Secretary (CS),Civil Services Officer (IAS/IPS/IFS/IRS),Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+C022 – Digital Marketing Certification,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ150,C022,Digital Marketing Certification,Digital Media Officer,Ministry of Information & Broadcasting,Digital Media Wing,Recruitment,Graduation / Certification,"₹35,400/month"
+GJ151,C022,Digital Marketing Certification,Social Media Manager,Government of India,Government Departments,Recruitment,Graduation / Certification,"₹35,400/month"
+GJ152,C022,Digital Marketing Certification,Content Management Officer,Ministry of Electronics & IT,Digital India Mission,Recruitment,Graduation,"₹44,900/month"
+GJ153,C022,Digital Marketing Certification,Public Relations Officer,Government Departments,Information & Public Relations,Recruitment,Graduation,"₹44,900/month"
+GJ154,C022,Digital Marketing Certification,Communication Officer,Government Organizations,Various Departments,Recruitment,Graduation,"₹44,900/month"
+,,,,,,,,
+,,,,,,,,
+C023 – Event Management,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ155,C023,Event Management,Event Coordinator,Ministry of Culture,Cultural Affairs Department,Recruitment,Graduation,"₹35,400/month"
+GJ156,C023,Event Management,Programme Coordinator,Ministry of Tourism,Tourism Department,Recruitment,Graduation,"₹35,400/month"
+GJ157,C023,Event Management,Cultural Event Officer,Ministry of Culture,Government Cultural Centers,Recruitment,Graduation,"₹44,900/month"
+GJ158,C023,Event Management,Exhibition Coordinator,Ministry of Commerce & Industry,Trade Promotion Organizations,Recruitment,Graduation,"₹44,900/month"
+GJ159,C023,Event Management,Public Relations Officer,Government Departments,Information & Public Relations,Recruitment,Graduation,"₹44,900/month"
+,,,,,,,,
+,,,,,,,,
+C024 – Heritage Conservation,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ160,C024,Heritage Conservation,Conservation Officer,Ministry of Culture,Archaeological Survey of India (ASI),Recruitment,Master's Preferred,"₹56,100/month"
+GJ161,C024,Heritage Conservation,Heritage Officer,Ministry of Culture,State Archaeology Departments,Recruitment,Graduation / Master's,"₹44,900/month"
+GJ162,C024,Heritage Conservation,Museum Conservation Officer,Ministry of Culture,National Museums,Recruitment,Graduation / Master's,"₹44,900/month"
+GJ163,C024,Heritage Conservation,Archaeological Conservator,Ministry of Culture,ASI,Recruitment,Graduation / Master's,"₹56,100/month"
+GJ164,C024,Heritage Conservation,Cultural Resource Officer,Ministry of Culture,Heritage Departments,Recruitment,Graduation,"₹44,900/month"
+,,,,,,,,
+,,,,,,,,
+C025 – Museology,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+GJ165,C025,Museology,Museum Curator,Ministry of Culture,National Museums,Recruitment,Master's Preferred,"₹56,100/month"
+GJ166,C025,Museology,Assistant Curator,Ministry of Culture,State Museums,Recruitment,Graduation / Master's,"₹44,900/month"
+GJ167,C025,Museology,Museum Education Officer,Ministry of Culture,National Museum,Recruitment,Graduation,"₹44,900/month"
+GJ168,C025,Museology,Collections Manager,Ministry of Culture,Government Museums,Recruitment,Graduation,"₹44,900/month"
+GJ169,C025,Museology,Museum Registrar,Ministry of Culture,Government Museums,Recruitment,Graduation,"₹44,900/month"
+GJ170,C025,Museology,Archivist,Ministry of Culture,National Archives of India,Recruitment,Graduation / Master's,"₹35,400/month"
+B001 – MBBS,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ001,B001,MBBS,Medical Officer,Ministry of Health & Family Welfare,Central Health Services,UPSC CMS / Recruitment,MBBS,"₹56,100/month"
+BGJ002,B001,MBBS,Medical Officer,State Health Department,Government Hospitals,State PSC / Recruitment,MBBS,"₹56,100/month"
+BGJ003,B001,MBBS,Doctor,Ministry of Railways,Railway Hospitals,Railway Recruitment,MBBS,"₹56,100/month"
+BGJ004,B001,MBBS,Medical Officer,Ministry of Defence,Armed Forces Medical Services (AFMS),AFMS Recruitment,MBBS,"₹56,100/month"
+BGJ005,B001,MBBS,Medical Officer,Ministry of Labour & Employment,ESIC Hospitals,ESIC Recruitment,MBBS,"₹56,100/month"
+BGJ006,B001,MBBS,Doctor,Ministry of Health & Family Welfare,AIIMS,AIIMS Recruitment,MBBS,"₹56,100/month"
+BGJ007,B001,MBBS,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+"MBBS graduates are commonly recruited by AIIMS, ESIC, Railways, Armed Forces Medical Services, Central Health Services, and state government health departments. ",,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+B002 – BDS,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ008,B002,BDS,Dental Officer,Ministry of Health & Family Welfare,Government Dental Hospitals,State Recruitment,BDS,"₹56,100/month"
+BGJ009,B002,BDS,Dental Surgeon,Ministry of Defence,Armed Forces Dental Services,Recruitment,BDS,"₹56,100/month"
+BGJ010,B002,BDS,Dental Officer,Ministry of Railways,Railway Hospitals,Recruitment,BDS,"₹56,100/month"
+BGJ011,B002,BDS,Dental Officer,Ministry of Labour & Employment,ESIC Hospitals,ESIC Recruitment,BDS,"₹56,100/month"
+BGJ012,B002,BDS,Lecturer (Dental),Ministry of Education,Government Dental Colleges,Recruitment,MDS Preferred,"₹57,700/month"
+BGJ013,B002,BDS,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B003 – BAMS,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ014,B003,BAMS,Ayurvedic Medical Officer,Ministry of AYUSH,Government Ayurvedic Hospitals,State PSC / Recruitment,BAMS,"₹56,100/month"
+BGJ015,B003,BAMS,Medical Officer,Ministry of AYUSH,National AYUSH Mission,Recruitment,BAMS,"₹56,100/month"
+BGJ016,B003,BAMS,Research Officer,Ministry of AYUSH,CCRAS,Recruitment,BAMS/MD,"₹56,100/month"
+BGJ017,B003,BAMS,Ayurvedic Doctor,State AYUSH Department,Government AYUSH Hospitals,Recruitment,BAMS,"₹56,100/month"
+BGJ018,B003,BAMS,Lecturer,Ministry of AYUSH,Government Ayurveda Colleges,Recruitment,MD (Ayurveda) Preferred,"₹57,700/month"
+BGJ019,B003,BAMS,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+"NEET is the common entrance examination for admission to MBBS, BDS, BAMS, BHMS and BUMS in India. ",,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+B004 – BHMS,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ020,B004,BHMS,Homeopathic Medical Officer,Ministry of AYUSH,Government Homeopathy Hospitals,Recruitment,BHMS,"₹56,100/month"
+BGJ021,B004,BHMS,Medical Officer,Ministry of AYUSH,National AYUSH Mission,Recruitment,BHMS,"₹56,100/month"
+BGJ022,B004,BHMS,Research Officer,Ministry of AYUSH,CCRH,Recruitment,BHMS,"₹56,100/month"
+BGJ023,B004,BHMS,Homeopathic Doctor,State AYUSH Department,Government Hospitals,State Recruitment,BHMS,"₹56,100/month"
+BGJ024,B004,BHMS,Lecturer,Ministry of AYUSH,Government Homeopathy Colleges,Recruitment,MD (Homeopathy) Preferred,"₹57,700/month"
+BGJ025,B004,BHMS,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B005 – BUMS,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ026,B005,BUMS,Unani Medical Officer,Ministry of AYUSH,Government Unani Hospitals,Recruitment,BUMS,"₹56,100/month"
+BGJ027,B005,BUMS,Medical Officer,Ministry of AYUSH,National AYUSH Mission,Recruitment,BUMS,"₹56,100/month"
+BGJ028,B005,BUMS,Research Officer,Ministry of AYUSH,CCRUM,Recruitment,BUMS,"₹56,100/month"
+BGJ029,B005,BUMS,Unani Doctor,State AYUSH Department,Government Hospitals,Recruitment,BUMS,"₹56,100/month"
+BGJ030,B005,BUMS,Lecturer,Ministry of AYUSH,Government Unani Colleges,Recruitment,MD (Unani) Preferred,"₹57,700/month"
+BGJ031,B005,BUMS,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+B006 – B.Sc. Nursing,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ032,B006,B.Sc. Nursing,Nursing Officer,Ministry of Health & Family Welfare,AIIMS,NORCET,B.Sc. Nursing,"₹44,900/month"
+BGJ033,B006,B.Sc. Nursing,Staff Nurse,State Health Department,Government Hospitals,State Recruitment,B.Sc. Nursing,"₹44,900/month"
+BGJ034,B006,B.Sc. Nursing,Nursing Officer,Ministry of Labour & Employment,ESIC Hospitals,ESIC Recruitment,B.Sc. Nursing,"₹44,900/month"
+BGJ035,B006,B.Sc. Nursing,Military Nursing Officer,Ministry of Defence,Military Nursing Service,MNS Recruitment,B.Sc. Nursing,"₹56,100/month"
+BGJ036,B006,B.Sc. Nursing,Railway Staff Nurse,Ministry of Railways,Railway Hospitals,RRB Recruitment,B.Sc. Nursing,"₹44,900/month"
+BGJ037,B006,B.Sc. Nursing,Community Health Officer,Ministry of Health & Family Welfare,National Health Mission,NHM Recruitment,B.Sc. Nursing,"₹35,400/month"
+BGJ038,B006,B.Sc. Nursing,Nursing Tutor,Ministry of Health & Family Welfare,Government Nursing Colleges,Recruitment,M.Sc. Nursing Preferred,"₹56,100/month"
+,,,,,,,,
+,,,,,,,,
+B007 – Bachelor of Pharmacy (B.Pharm),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ039,B007,Bachelor of Pharmacy (B.Pharm),Pharmacist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Pharm,"₹35,400/month"
+BGJ040,B007,Bachelor of Pharmacy (B.Pharm),Drug Inspector,Ministry of Health & Family Welfare,CDSCO / State Drug Control Department,UPSC / State PSC,B.Pharm,"₹56,100/month"
+BGJ041,B007,Bachelor of Pharmacy (B.Pharm),Scientific Officer,Ministry of Science & Technology,Government Research Labs,Recruitment,B.Pharm,"₹56,100/month"
+BGJ042,B007,Bachelor of Pharmacy (B.Pharm),Pharmacovigilance Officer,Ministry of Health & Family Welfare,Government Medical Institutions,Recruitment,B.Pharm,"₹44,900/month"
+BGJ043,B007,Bachelor of Pharmacy (B.Pharm),Quality Control Officer,Government Pharmaceutical Units,State Drug Laboratories,Recruitment,B.Pharm,"₹44,900/month"
+BGJ044,B007,Bachelor of Pharmacy (B.Pharm),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B008 – Pharm.D,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ045,B008,Pharm.D,Clinical Pharmacist,Ministry of Health & Family Welfare,AIIMS,Recruitment,Pharm.D,"₹56,100/month"
+BGJ046,B008,Pharm.D,Hospital Pharmacist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,Pharm.D,"₹44,900/month"
+BGJ047,B008,Pharm.D,Drug Safety Officer,CDSCO,Central Drugs Standard Control Organization,Recruitment,Pharm.D,"₹56,100/month"
+BGJ048,B008,Pharm.D,Pharmacovigilance Officer,Ministry of Health & Family Welfare,Government Medical Institutions,Recruitment,Pharm.D,"₹56,100/month"
+BGJ049,B008,Pharm.D,Research Pharmacist,ICMR,Government Research Institutes,Recruitment,Pharm.D,"₹56,100/month"
+BGJ050,B008,Pharm.D,Medical Scientific Officer,Ministry of Health & Family Welfare,Central Health Institutions,Recruitment,Pharm.D,"₹56,100/month"
+,,,,,,,,
+,,,,,,,,
+B009 – Bachelor of Physiotherapy (BPT),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ051,B009,Bachelor of Physiotherapy (BPT),Physiotherapist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,BPT,"₹44,900/month"
+BGJ052,B009,Bachelor of Physiotherapy (BPT),Physiotherapist,Ministry of Defence,Armed Forces Hospitals,Recruitment,BPT,"₹56,100/month"
+BGJ053,B009,Bachelor of Physiotherapy (BPT),Rehabilitation Officer,Ministry of Social Justice & Empowerment,Rehabilitation Centres,Recruitment,BPT,"₹44,900/month"
+BGJ054,B009,Bachelor of Physiotherapy (BPT),Sports Physiotherapist,Ministry of Youth Affairs & Sports,Sports Authority of India,Recruitment,BPT,"₹56,100/month"
+BGJ055,B009,Bachelor of Physiotherapy (BPT),Physiotherapy Lecturer,Ministry of Education,Government Colleges,Recruitment,MPT Preferred,"₹57,700/month"
+BGJ056,B009,Bachelor of Physiotherapy (BPT),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B010 – B.Sc. Biotechnology,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ057,B010,B.Sc. Biotechnology,Research Assistant,Department of Biotechnology,DBT Research Institutes,Recruitment,B.Sc./M.Sc.,"₹35,400/month"
+BGJ058,B010,B.Sc. Biotechnology,Scientific Assistant,CSIR,CSIR Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ059,B010,B.Sc. Biotechnology,Lab Technologist,Ministry of Health & Family Welfare,Government Laboratories,Recruitment,B.Sc. Biotechnology,"₹35,400/month"
+BGJ060,B010,B.Sc. Biotechnology,Technical Officer,ICMR,Government Research Institutes,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ061,B010,B.Sc. Biotechnology,Research Fellow,Department of Biotechnology,DBT Projects,DBT Recruitment,M.Sc. Preferred,"₹37,000+/month"
+BGJ062,B010,B.Sc. Biotechnology,Scientific Officer,Ministry of Science & Technology,National Research Laboratories,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ063,B010,B.Sc. Biotechnology,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+B011 – B.Sc. Microbiology,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ064,B011,B.Sc. Microbiology,Microbiologist,Ministry of Health & Family Welfare,Government Medical Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ065,B011,B.Sc. Microbiology,Research Assistant,Indian Council of Medical Research (ICMR),Research Institutes,Recruitment,B.Sc./M.Sc.,"₹35,400/month"
+BGJ066,B011,B.Sc. Microbiology,Scientific Assistant,Council of Scientific & Industrial Research (CSIR),CSIR Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ067,B011,B.Sc. Microbiology,Laboratory Technologist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Sc.,"₹35,400/month"
+BGJ068,B011,B.Sc. Microbiology,Food Safety Officer,Ministry of Health & Family Welfare,FSSAI,Recruitment,Additional eligibility may apply,"₹44,900/month"
+BGJ069,B011,B.Sc. Microbiology,Scientific Officer,Ministry of Science & Technology,National Research Laboratories,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ070,B011,B.Sc. Microbiology,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B012 – B.Sc. Biochemistry,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ071,B012,B.Sc. Biochemistry,Biochemist,Ministry of Health & Family Welfare,Government Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ072,B012,B.Sc. Biochemistry,Scientific Assistant,CSIR,Research Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ073,B012,B.Sc. Biochemistry,Research Assistant,ICMR,Medical Research Institutes,Recruitment,B.Sc./M.Sc.,"₹35,400/month"
+BGJ074,B012,B.Sc. Biochemistry,Laboratory Officer,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Sc.,"₹35,400/month"
+BGJ075,B012,B.Sc. Biochemistry,Technical Officer,Department of Biotechnology (DBT),Biotechnology Institutes,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ076,B012,B.Sc. Biochemistry,Scientific Officer,Ministry of Science & Technology,National Research Laboratories,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ077,B012,B.Sc. Biochemistry,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B013 – B.Sc. Genetics,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ078,B013,B.Sc. Genetics,Genetic Research Assistant,Department of Biotechnology,DBT Research Centres,Recruitment,B.Sc./M.Sc.,"₹35,400/month"
+BGJ079,B013,B.Sc. Genetics,Laboratory Scientist,ICMR,Government Research Institutes,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ080,B013,B.Sc. Genetics,Technical Officer,Department of Biotechnology,National Biotechnology Centres,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ081,B013,B.Sc. Genetics,Research Fellow,DBT,Government Projects,Recruitment,M.Sc. Preferred,"₹37,000+/month"
+BGJ082,B013,B.Sc. Genetics,Scientific Officer,Ministry of Science & Technology,Government Research Labs,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ083,B013,B.Sc. Genetics,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B014 – B.Sc. Zoology,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ084,B014,B.Sc. Zoology,Zoologist,"Ministry of Environment, Forest & Climate Change",Zoological Survey of India (ZSI),Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ085,B014,B.Sc. Zoology,Wildlife Biologist,"Ministry of Environment, Forest & Climate Change",Wildlife Institutes,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ086,B014,B.Sc. Zoology,Forest Range Officer,State Forest Department,Forest Department,State Forest Service Exam,Graduation,"₹44,900/month"
+BGJ087,B014,B.Sc. Zoology,Research Assistant,Zoological Survey of India,Research Division,Recruitment,B.Sc./M.Sc.,"₹35,400/month"
+BGJ088,B014,B.Sc. Zoology,Laboratory Officer,Government Universities,Zoology Laboratories,Recruitment,B.Sc.,"₹35,400/month"
+BGJ089,B014,B.Sc. Zoology,Scientific Officer,Ministry of Environment,Government Research Institutes,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ090,B014,B.Sc. Zoology,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B015 – B.Sc. Botany,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ091,B015,B.Sc. Botany,Botanist,"Ministry of Environment, Forest & Climate Change",Botanical Survey of India (BSI),Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ092,B015,B.Sc. Botany,Research Assistant,Botanical Survey of India,Research Division,Recruitment,B.Sc./M.Sc.,"₹35,400/month"
+BGJ093,B015,B.Sc. Botany,Scientific Assistant,CSIR,Government Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ094,B015,B.Sc. Botany,Forest Officer,State Forest Department,Forest Department,State Forest Service Exam,Graduation,"₹44,900/month"
+BGJ095,B015,B.Sc. Botany,Plant Research Officer,Department of Biotechnology,Government Research Institutes,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ096,B015,B.Sc. Botany,Scientific Officer,Ministry of Science & Technology,National Research Laboratories,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ097,B015,B.Sc. Botany,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+B016 – B.Sc. Agriculture,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ098,B016,B.Sc. Agriculture,Agricultural Officer,Ministry of Agriculture & Farmers Welfare,State Agriculture Department,State PSC / Recruitment,B.Sc. Agriculture,"₹44,900/month"
+BGJ099,B016,B.Sc. Agriculture,Agriculture Development Officer,Ministry of Agriculture & Farmers Welfare,Department of Agriculture,Recruitment,B.Sc. Agriculture,"₹44,900/month"
+BGJ100,B016,B.Sc. Agriculture,Scientist,Indian Council of Agricultural Research (ICAR),ICAR Institutes,ASRB NET / Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ101,B016,B.Sc. Agriculture,Agricultural Extension Officer,State Agriculture Department,Agriculture Extension Services,Recruitment,B.Sc. Agriculture,"₹44,900/month"
+BGJ102,B016,B.Sc. Agriculture,Seed Certification Officer,State Seed Certification Agency,Agriculture Department,Recruitment,B.Sc. Agriculture,"₹44,900/month"
+BGJ103,B016,B.Sc. Agriculture,Rural Development Officer,Ministry of Rural Development,Rural Development Department,Recruitment,Graduation,"₹44,900/month"
+BGJ104,B016,B.Sc. Agriculture,NABARD Development Officer,NABARD,Banking & Rural Development,NABARD Recruitment,Graduation,"₹56,100/month"
+BGJ105,B016,B.Sc. Agriculture,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B017 – B.Sc. Horticulture,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ106,B017,B.Sc. Horticulture,Horticulture Officer,Ministry of Agriculture & Farmers Welfare,Horticulture Department,State PSC / Recruitment,B.Sc. Horticulture,"₹44,900/month"
+BGJ107,B017,B.Sc. Horticulture,Horticulture Development Officer,State Horticulture Department,Government Horticulture Services,Recruitment,B.Sc. Horticulture,"₹44,900/month"
+BGJ108,B017,B.Sc. Horticulture,Scientist,ICAR,Horticulture Research Institutes,ASRB NET / Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ109,B017,B.Sc. Horticulture,Plantation Officer,State Agriculture Department,Plantation Division,Recruitment,B.Sc. Horticulture,"₹44,900/month"
+BGJ110,B017,B.Sc. Horticulture,Nursery Development Officer,Government Nurseries,Horticulture Department,Recruitment,B.Sc. Horticulture,"₹35,400/month"
+BGJ111,B017,B.Sc. Horticulture,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B018 – B.V.Sc. & Animal Husbandry,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ112,B018,B.V.Sc. & Animal Husbandry,Veterinary Officer,Department of Animal Husbandry & Dairying,State Animal Husbandry Department,State PSC / Recruitment,B.V.Sc.,"₹56,100/month"
+BGJ113,B018,B.V.Sc. & Animal Husbandry,Veterinary Surgeon,"Ministry of Fisheries, Animal Husbandry & Dairying",Government Veterinary Hospitals,Recruitment,B.V.Sc.,"₹56,100/month"
+BGJ114,B018,B.V.Sc. & Animal Husbandry,Livestock Development Officer,State Animal Husbandry Department,Livestock Division,Recruitment,B.V.Sc.,"₹44,900/month"
+BGJ115,B018,B.V.Sc. & Animal Husbandry,Veterinary Research Officer,ICAR,Veterinary Research Institutes,Recruitment,M.V.Sc. Preferred,"₹56,100/month"
+BGJ116,B018,B.V.Sc. & Animal Husbandry,Animal Health Officer,State Government,Veterinary Services,Recruitment,B.V.Sc.,"₹44,900/month"
+BGJ117,B018,B.V.Sc. & Animal Husbandry,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B019 – B.Sc. Forensic Science,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ118,B019,B.Sc. Forensic Science,Forensic Scientist,Ministry of Home Affairs,Central Forensic Science Laboratory (CFSL),Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ119,B019,B.Sc. Forensic Science,Scientific Assistant,State Forensic Science Laboratory,Forensic Department,Recruitment,B.Sc. Forensic Science,"₹44,900/month"
+BGJ120,B019,B.Sc. Forensic Science,Crime Scene Investigator,Ministry of Home Affairs,CFSL,Recruitment,B.Sc. Forensic Science,"₹44,900/month"
+BGJ121,B019,B.Sc. Forensic Science,Fingerprint Expert,State Police Department,Fingerprint Bureau,Recruitment,B.Sc. Forensic Science,"₹35,400/month"
+BGJ122,B019,B.Sc. Forensic Science,DNA Analyst,CFSL,DNA Division,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ123,B019,B.Sc. Forensic Science,Forensic Laboratory Officer,State Government,Forensic Laboratory,Recruitment,B.Sc. Forensic Science,"₹44,900/month"
+BGJ124,B019,B.Sc. Forensic Science,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B020 – B.Sc. Food Technology,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ125,B020,B.Sc. Food Technology,Food Safety Officer,Ministry of Health & Family Welfare,Food Safety and Standards Authority of India (FSSAI),FSSAI Recruitment,B.Sc. Food Technology,"₹44,900/month"
+BGJ126,B020,B.Sc. Food Technology,Food Analyst,FSSAI,Government Food Testing Laboratories,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ127,B020,B.Sc. Food Technology,Quality Control Officer,Ministry of Consumer Affairs,Food Corporation of India (FCI),Recruitment,B.Sc. Food Technology,"₹44,900/month"
+BGJ128,B020,B.Sc. Food Technology,Scientific Officer,Ministry of Science & Technology,CSIR Food Research Institutes,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ129,B020,B.Sc. Food Technology,Technical Officer,Ministry of Food Processing Industries,Food Processing Department,Recruitment,B.Sc. Food Technology,"₹44,900/month"
+BGJ130,B020,B.Sc. Food Technology,Food Inspector,State Food Safety Department,State Government,State Recruitment,B.Sc. Food Technology,"₹44,900/month"
+BGJ131,B020,B.Sc. Food Technology,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+B021 – B.Sc. Nutrition & Dietetics,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ132,B021,B.Sc. Nutrition & Dietetics,Dietitian,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Sc. Nutrition,"₹44,900/month"
+BGJ133,B021,B.Sc. Nutrition & Dietetics,Nutrition Officer,Ministry of Women & Child Development,ICDS,Recruitment,B.Sc. Nutrition,"₹44,900/month"
+BGJ134,B021,B.Sc. Nutrition & Dietetics,Public Health Nutritionist,National Health Mission,Health Department,Recruitment,B.Sc./M.Sc.,"₹44,900/month"
+BGJ135,B021,B.Sc. Nutrition & Dietetics,Food Safety Officer,FSSAI,Food Safety Department,FSSAI Recruitment,Additional Eligibility,"₹44,900/month"
+BGJ136,B021,B.Sc. Nutrition & Dietetics,Nutrition Educator,Ministry of Health & Family Welfare,Government Health Programs,Recruitment,B.Sc. Nutrition,"₹35,400/month"
+BGJ137,B021,B.Sc. Nutrition & Dietetics,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B022 – B.Sc. Medical Laboratory Technology (MLT),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ138,B022,B.Sc. Medical Laboratory Technology (MLT),Medical Laboratory Technologist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Sc. MLT,"₹35,400/month"
+BGJ139,B022,B.Sc. Medical Laboratory Technology (MLT),Laboratory Technician,AIIMS,Government Medical Institutions,Recruitment,B.Sc. MLT,"₹35,400/month"
+BGJ140,B022,B.Sc. Medical Laboratory Technology (MLT),Scientific Assistant,ICMR,Medical Research Institutes,Recruitment,B.Sc. MLT,"₹44,900/month"
+BGJ141,B022,B.Sc. Medical Laboratory Technology (MLT),Pathology Technologist,Ministry of Health & Family Welfare,Government Diagnostic Centres,Recruitment,B.Sc. MLT,"₹35,400/month"
+BGJ142,B022,B.Sc. Medical Laboratory Technology (MLT),Laboratory Officer,State Health Department,Government Laboratories,Recruitment,B.Sc. MLT,"₹44,900/month"
+BGJ143,B022,B.Sc. Medical Laboratory Technology (MLT),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B023 – B.Sc. Radiology & Imaging Technology,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ144,B023,B.Sc. Radiology & Imaging Technology,Radiology Technologist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Sc. Radiology,"₹44,900/month"
+BGJ145,B023,B.Sc. Radiology & Imaging Technology,MRI Technician,AIIMS,Government Medical Institutions,Recruitment,B.Sc. Radiology,"₹44,900/month"
+BGJ146,B023,B.Sc. Radiology & Imaging Technology,CT Scan Technologist,State Health Department,Government Hospitals,Recruitment,B.Sc. Radiology,"₹44,900/month"
+BGJ147,B023,B.Sc. Radiology & Imaging Technology,Imaging Technologist,ESIC Hospitals,Government Medical Institutions,Recruitment,B.Sc. Radiology,"₹44,900/month"
+BGJ148,B023,B.Sc. Radiology & Imaging Technology,Radiology Instructor,Ministry of Education,Government Medical Colleges,Recruitment,M.Sc. Preferred,"₹56,100/month"
+BGJ149,B023,B.Sc. Radiology & Imaging Technology,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B024 – B.Sc. Operation Theatre Technology (OTT),,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ150,B024,B.Sc. Operation Theatre Technology (OTT),Operation Theatre Technologist,Ministry of Health & Family Welfare,Government Hospitals,Recruitment,B.Sc. OTT,"₹35,400/month"
+BGJ151,B024,B.Sc. Operation Theatre Technology (OTT),Surgical Assistant,AIIMS,Government Medical Institutions,Recruitment,B.Sc. OTT,"₹35,400/month"
+BGJ152,B024,B.Sc. Operation Theatre Technology (OTT),OT Technician,ESIC Hospitals,Government Hospitals,Recruitment,B.Sc. OTT,"₹35,400/month"
+BGJ153,B024,B.Sc. Operation Theatre Technology (OTT),Emergency Care Technician,State Health Department,Government Emergency Centres,Recruitment,B.Sc. OTT,"₹35,400/month"
+BGJ154,B024,B.Sc. Operation Theatre Technology (OTT),Medical Equipment Technician,Government Medical Colleges,Medical Institutions,Recruitment,B.Sc. OTT,"₹44,900/month"
+BGJ155,B024,B.Sc. Operation Theatre Technology (OTT),Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10
+,,,,,,,,
+,,,,,,,,
+B025 – B.Sc. Optometry,,,,,,,,
+,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Name,Ministry,Department,Recruitment_Exam,Eligibility,Starting_Salary
+BGJ156,B025,B.Sc. Optometry,Optometrist,Ministry of Health & Family Welfare,Government Eye Hospitals,Recruitment,B.Sc. Optometry,"₹44,900/month"
+BGJ157,B025,B.Sc. Optometry,Vision Care Officer,AIIMS,Ophthalmology Department,Recruitment,B.Sc. Optometry,"₹44,900/month"
+BGJ158,B025,B.Sc. Optometry,Ophthalmic Technician,State Health Department,Government Hospitals,Recruitment,B.Sc. Optometry,"₹35,400/month"
+BGJ159,B025,B.Sc. Optometry,Low Vision Specialist,Government Rehabilitation Centres,Disability Services,Recruitment,B.Sc. Optometry,"₹44,900/month"
+BGJ160,B025,B.Sc. Optometry,Eye Care Instructor,Government Medical Colleges,Ophthalmology Department,Recruitment,M.Optom Preferred,"₹56,100/month"
+BGJ161,B025,B.Sc. Optometry,Civil Services Officer,Government of India,Various Ministries,UPSC CSE,Graduation,Pay Level 10

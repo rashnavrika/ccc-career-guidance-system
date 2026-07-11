@@ -1,0 +1,540 @@
+﻿Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ001,C001,B.A. (History),Historian,Research,"INTACH, UNESCO Projects","Research, Analysis",Fresher,₹4–7 LPA,Office,Senior Historian
+PJ002,C001,B.A. (History),Museum Curator,Museums,"Salar Jung Museum, Indian Museum, Private Museums","History, Communication",Entry Level,₹4–8 LPA,Office,Chief Curator
+PJ003,C001,B.A. (History),Heritage Consultant,Heritage,"INTACH, Heritage India","Research, Documentation",Entry Level,₹5–10 LPA,Hybrid,Heritage Manager
+PJ004,C001,B.A. (History),Content Writer,EdTech,"BYJU'S, Unacademy, Testbook","Writing, Research",Fresher,₹3–6 LPA,Remote/Hybrid,Content Manager
+PJ005,C001,B.A. (History),Research Associate,Think Tanks,"ORF, CPR","Research, Critical Thinking",Entry Level,₹5–8 LPA,Office,Research Manager
+PJ006,C001,B.A. (History),Tour Guide,Tourism,"Thomas Cook, SOTC, Heritage Walks",Communication,Fresher,₹3–5 LPA,Field,Tourism Manager
+PJ007,C001,B.A. (History),Archivist,Archives,"Private Museums, Libraries",Documentation,Entry Level,₹4–7 LPA,Office,Archive Manager
+PJ008,C001,B.A. (History),Academic Content Developer,Education,"Vedantu, Physics Wallah",Subject Knowledge,Fresher,₹4–8 LPA,Hybrid,Academic Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C002 – B.A. (Political Science),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ009,C002,B.A. (Political Science),Policy Analyst,Public Policy,"NITI-linked Think Tanks, ORF","Research, Analysis",Entry Level,₹6–10 LPA,Office,Senior Policy Analyst
+PJ010,C002,B.A. (Political Science),Political Consultant,Consulting,Political Consulting Firms,Communication,Entry Level,₹5–12 LPA,Field,Campaign Manager
+PJ011,C002,B.A. (Political Science),Research Associate,Think Tanks,"CPR, PRS India",Research,Fresher,₹5–8 LPA,Office,Research Lead
+PJ012,C002,B.A. (Political Science),Content Writer,Media,"The Hindu, Indian Express",Writing,Fresher,₹3–6 LPA,Hybrid,Editor
+PJ013,C002,B.A. (Political Science),NGO Program Officer,NGOs,"CRY, Save the Children",Communication,Entry Level,₹4–7 LPA,Field,Program Manager
+PJ014,C002,B.A. (Political Science),Public Relations Executive,Corporate,"Edelman, Adfactors PR",Communication,Fresher,₹4–8 LPA,Office,PR Manager
+PJ015,C002,B.A. (Political Science),HR Executive,Corporate,"TCS, Infosys, Wipro",Communication,Fresher,₹4–7 LPA,Office,HR Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C003 – B.A. (Economics),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ016,C003,B.A. (Economics),Economist,Finance,"Deloitte, EY, KPMG","Economics, Statistics",Entry Level,₹7–12 LPA,Office,Senior Economist
+PJ017,C003,B.A. (Economics),Data Analyst,IT,"Accenture, Cognizant","Excel, SQL",Fresher,₹5–10 LPA,Hybrid,Data Scientist
+PJ018,C003,B.A. (Economics),Financial Analyst,Finance,"Goldman Sachs, JP Morgan",Finance,Fresher,₹6–12 LPA,Office,Finance Manager
+PJ019,C003,B.A. (Economics),Business Analyst,Consulting,"Deloitte, PwC",Problem Solving,Entry Level,₹6–11 LPA,Hybrid,Senior Business Analyst
+PJ020,C003,B.A. (Economics),Banking Associate,Banking,"HDFC, ICICI, Axis Bank",Banking Knowledge,Fresher,₹4–7 LPA,Office,Branch Manager
+PJ021,C003,B.A. (Economics),Research Associate,Research,"CRISIL, ICRA",Research,Entry Level,₹5–8 LPA,Office,Research Manager
+PJ022,C003,B.A. (Economics),Market Analyst,Market Research,"NielsenIQ, Kantar",Analytics,Fresher,₹5–9 LPA,Hybrid,Market Research Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C004 – B.Com,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ023,C004,B.Com,Accountant,Finance,"TCS, Infosys, Wipro",Accounting,Fresher,₹3–6 LPA,Office,Senior Accountant
+PJ024,C004,B.Com,Financial Analyst,Finance,"EY, Deloitte, KPMG",Finance,Entry Level,₹6–10 LPA,Office,Finance Manager
+PJ025,C004,B.Com,Tax Consultant,Finance,"PwC, EY",Taxation,Entry Level,₹5–9 LPA,Office,Tax Manager
+PJ026,C004,B.Com,Auditor,Audit,"Deloitte, KPMG",Auditing,Entry Level,₹5–10 LPA,Office,Audit Manager
+PJ027,C004,B.Com,Banking Executive,Banking,"HDFC, ICICI, SBI",Communication,Fresher,₹4–7 LPA,Office,Branch Manager
+PJ028,C004,B.Com,Accounts Executive,Corporate,"Reliance, Aditya Birla","Tally, Excel",Fresher,₹3–6 LPA,Office,Accounts Manager
+PJ029,C004,B.Com,Payroll Executive,HR & Finance,"Accenture, Genpact",Payroll Software,Fresher,₹4–7 LPA,Office,Payroll Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C005 – B.Com (Honours),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ030,C005,B.Com (Honours),Financial Analyst,Finance,"Goldman Sachs, JP Morgan",Financial Analysis,Entry Level,₹7–12 LPA,Office,Finance Manager
+PJ031,C005,B.Com (Honours),Investment Analyst,Investment,"Morgan Stanley, BlackRock",Investment Analysis,Entry Level,₹8–15 LPA,Office,Portfolio Manager
+PJ032,C005,B.Com (Honours),Auditor,Audit,"Deloitte, EY",Auditing,Entry Level,₹6–10 LPA,Office,Audit Manager
+PJ033,C005,B.Com (Honours),Tax Consultant,Finance,"PwC, EY",Taxation,Entry Level,₹5–9 LPA,Office,Tax Manager
+PJ034,C005,B.Com (Honours),Banking Executive,Banking,"ICICI, Axis Bank",Banking,Fresher,₹4–7 LPA,Office,Branch Manager
+PJ035,C005,B.Com (Honours),Business Analyst,Consulting,"Accenture, Deloitte",Analysis,Entry Level,₹6–11 LPA,Hybrid,Senior Business Analyst
+PJ036,C005,B.Com (Honours),Finance Executive,Corporate,"Reliance, Tata Group",Finance,Fresher,₹4–8 LPA,Office,Finance Manager
+C006 – BBA,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ037,C006,BBA,Business Development Executive,Corporate,"TCS, Infosys, Wipro","Communication, Sales",Fresher,₹4–7 LPA,Office,Business Development Manager
+PJ038,C006,BBA,Marketing Executive,Marketing,"Amazon, Flipkart, Reliance Retail","Marketing, Communication",Fresher,₹4–8 LPA,Hybrid,Marketing Manager
+PJ039,C006,BBA,HR Executive,Human Resources,"Accenture, Cognizant, Infosys","HR, Communication",Fresher,₹4–7 LPA,Office,HR Manager
+PJ040,C006,BBA,Operations Executive,Operations,"Amazon, DHL",Operations Management,Entry Level,₹5–8 LPA,Office,Operations Manager
+PJ041,C006,BBA,Management Trainee,Corporate,"ITC, Tata Group, Aditya Birla",Leadership,Fresher,₹5–9 LPA,Office,Department Manager
+PJ042,C006,BBA,Sales Executive,Sales,"HDFC Bank, ICICI Bank","Sales, Customer Service",Fresher,₹4–7 LPA,Field/Office,Sales Manager
+PJ043,C006,BBA,Entrepreneur,Startup,Self Employment,Business Skills,Any,Varies,Flexible,Business Owner
+,,,,,,,,,,
+,,,,,,,,,,
+C007 – BMS (Bachelor of Management Studies),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ044,C007,BMS,Business Analyst,Consulting,"Deloitte, PwC, EY",Analytical Skills,Entry Level,₹6–11 LPA,Hybrid,Senior Business Analyst
+PJ045,C007,BMS,Operations Executive,Operations,"Amazon, Flipkart",Management,Fresher,₹5–8 LPA,Office,Operations Manager
+PJ046,C007,BMS,Project Coordinator,IT,"Infosys, TCS",Coordination,Entry Level,₹5–9 LPA,Hybrid,Project Manager
+PJ047,C007,BMS,HR Executive,HR,"Wipro, Accenture",HR Management,Fresher,₹4–7 LPA,Office,HR Manager
+PJ048,C007,BMS,Marketing Executive,Marketing,"Nestlé, HUL",Marketing,Fresher,₹4–8 LPA,Hybrid,Marketing Manager
+PJ049,C007,BMS,Client Relationship Executive,Corporate,Tech Mahindra,Communication,Fresher,₹4–7 LPA,Office,Client Relationship Manager
+PJ050,C007,BMS,Business Consultant,Consulting,"KPMG, Deloitte",Problem Solving,Entry Level,₹6–12 LPA,Hybrid,Senior Consultant
+,,,,,,,,,,
+,,,,,,,,,,
+C008 – Integrated Law (BA LLB),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ051,C008,Integrated Law (BA LLB),Advocate,Legal,Law Firms,Legal Knowledge,Fresher,₹4–10 LPA,Office/Court,Senior Advocate
+PJ052,C008,Integrated Law (BA LLB),Corporate Lawyer,Corporate,"Tata, Reliance, Infosys",Corporate Law,Entry Level,₹8–18 LPA,Office,Legal Head
+PJ053,C008,Integrated Law (BA LLB),Legal Consultant,Consulting,"Deloitte Legal, EY Law",Legal Research,Entry Level,₹6–12 LPA,Hybrid,Senior Consultant
+PJ054,C008,Integrated Law (BA LLB),Compliance Officer,Banking,"HDFC, ICICI",Compliance,Entry Level,₹6–10 LPA,Office,Compliance Manager
+PJ055,C008,Integrated Law (BA LLB),Legal Advisor,MNC,"Amazon, Google, Microsoft",Legal Drafting,Experienced,₹10–25 LPA,Hybrid,Chief Legal Officer
+PJ056,C008,Integrated Law (BA LLB),Contract Manager,Corporate,"L&T, Tata Projects",Contract Management,Entry Level,₹6–12 LPA,Office,Legal Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C009 – Bachelor of Social Work (BSW),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ057,C009,Bachelor of Social Work (BSW),Social Worker,NGO,"CRY, UNICEF, CARE India",Counselling,Fresher,₹3–6 LPA,Field,Senior Social Worker
+PJ058,C009,Bachelor of Social Work (BSW),Program Coordinator,NGO,Smile Foundation,Leadership,Entry Level,₹5–8 LPA,Field,Program Manager
+PJ059,C009,Bachelor of Social Work (BSW),Community Development Officer,Development Sector,World Vision,Communication,Entry Level,₹4–7 LPA,Field,Regional Manager
+PJ060,C009,Bachelor of Social Work (BSW),CSR Executive,Corporate,"Infosys Foundation, Tata Trusts",CSR Knowledge,Entry Level,₹5–9 LPA,Office,CSR Manager
+PJ061,C009,Bachelor of Social Work (BSW),Rehabilitation Officer,Healthcare,Apollo Foundation,Counselling,Entry Level,₹4–7 LPA,Field,Rehabilitation Manager
+PJ062,C009,Bachelor of Social Work (BSW),NGO Project Officer,NGO,Oxfam India,Project Management,Entry Level,₹4–8 LPA,Field,Project Director
+,,,,,,,,,,
+,,,,,,,,,,
+C010 – Bachelor of Public Administration (BPA),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ063,C010,Bachelor of Public Administration (BPA),Policy Analyst,Consulting,"Deloitte, KPMG",Research,Entry Level,₹6–10 LPA,Office,Senior Policy Analyst
+PJ064,C010,Bachelor of Public Administration (BPA),Administrative Executive,Corporate,"Tata Group, Reliance",Administration,Fresher,₹4–7 LPA,Office,Administrative Manager
+PJ065,C010,Bachelor of Public Administration (BPA),Public Affairs Executive,Corporate,"Adani Group, Vedanta",Public Relations,Entry Level,₹5–9 LPA,Office,Public Affairs Manager
+PJ066,C010,Bachelor of Public Administration (BPA),CSR Executive,Corporate,Infosys Foundation,CSR,Entry Level,₹5–8 LPA,Hybrid,CSR Manager
+PJ067,C010,Bachelor of Public Administration (BPA),NGO Program Manager,NGO,CARE India,Leadership,Experienced,₹6–10 LPA,Field,Regional Director
+PJ068,C010,Bachelor of Public Administration (BPA),Research Associate,Think Tank,"Observer Research Foundation (ORF), Centre for Policy Research (CPR)","Research, Data Analysis",Entry Level,₹5–9 LPA,Office,Senior Research Associate
+,,,,,,,,,,
+C011 – B.A. International Relations,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ069,C011,B.A. International Relations,International Relations Analyst,Consulting,"Deloitte, EY, KPMG","Research, Communication",Entry Level,₹6–10 LPA,Office,Senior Analyst
+PJ070,C011,B.A. International Relations,Political Risk Analyst,Consulting,"Eurasia Group, Control Risks",Analytical Skills,Entry Level,₹8–15 LPA,Hybrid,Risk Consultant
+PJ071,C011,B.A. International Relations,Research Associate,Think Tanks,"ORF, CPR",Research,Fresher,₹5–8 LPA,Office,Research Manager
+PJ072,C011,B.A. International Relations,International Business Executive,Corporate,"Tata Group, Reliance",Business Communication,Entry Level,₹6–12 LPA,Hybrid,International Business Manager
+PJ073,C011,B.A. International Relations,NGO Program Officer,NGOs,"UNICEF, Save the Children",Leadership,Entry Level,₹5–9 LPA,Field,Program Manager
+PJ074,C011,B.A. International Relations,Foreign Trade Executive,Export & Import,"Adani Ports, DP World",International Trade,Entry Level,₹5–10 LPA,Office,Trade Manager
+PJ075,C011,B.A. International Relations,Corporate Communications Executive,Corporate,"Infosys, Wipro",Communication,Fresher,₹4–7 LPA,Office,Communications Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C012 – BJMC (Journalism & Mass Communication),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ076,C012,BJMC,Journalist,Media,"The Hindu, Indian Express","Reporting, Writing",Fresher,₹4–8 LPA,Field,Senior Journalist
+PJ077,C012,BJMC,News Reporter,Media,"NDTV, TV9, ABP",Communication,Fresher,₹4–8 LPA,Field,News Editor
+PJ078,C012,BJMC,Content Writer,Digital Media,"BYJU'S, Unacademy",Writing,Fresher,₹3–7 LPA,Remote,Content Manager
+PJ079,C012,BJMC,Social Media Manager,Marketing,"Amazon, Flipkart",Social Media Marketing,Entry Level,₹5–9 LPA,Hybrid,Digital Marketing Manager
+PJ080,C012,BJMC,Public Relations Executive,PR,"Edelman, Adfactors PR",Communication,Entry Level,₹5–9 LPA,Office,PR Manager
+PJ081,C012,BJMC,Video Producer,Media,"Zee Media, Sun TV",Video Editing,Entry Level,₹5–10 LPA,Hybrid,Production Manager
+PJ082,C012,BJMC,Digital Content Creator,Media,"YouTube, Meta",Creativity,Fresher,₹4–12 LPA,Remote,Creative Director
+,,,,,,,,,,
+,,,,,,,,,,
+C013 – Hotel Management (BHM),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ083,C013,Hotel Management (BHM),Hotel Manager,Hospitality,"Taj Hotels, Oberoi, ITC Hotels",Leadership,Entry Level,₹6–12 LPA,Office,General Manager
+PJ084,C013,Hotel Management (BHM),Front Office Executive,Hospitality,"Marriott, Hyatt",Customer Service,Fresher,₹3–6 LPA,Office,Front Office Manager
+PJ085,C013,Hotel Management (BHM),Food & Beverage Manager,Hospitality,"Radisson, Lemon Tree",Hospitality Management,Entry Level,₹5–10 LPA,Office,Operations Manager
+PJ086,C013,Hotel Management (BHM),Event Manager,Hospitality,"Taj, Marriott",Event Planning,Entry Level,₹5–9 LPA,Hybrid,Senior Event Manager
+PJ087,C013,Hotel Management (BHM),Restaurant Manager,Hospitality,"Barbeque Nation, Domino's",Team Management,Entry Level,₹4–8 LPA,Office,Area Manager
+PJ088,C013,Hotel Management (BHM),Guest Relations Executive,Hospitality,"Hilton, Hyatt",Communication,Fresher,₹3–6 LPA,Office,Guest Relations Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C014 – Travel & Tourism,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ089,C014,Travel & Tourism,Travel Consultant,Tourism,"Thomas Cook, MakeMyTrip",Customer Service,Fresher,₹3–6 LPA,Office,Travel Manager
+PJ090,C014,Travel & Tourism,Tour Manager,Tourism,"SOTC, Veena World",Leadership,Entry Level,₹4–8 LPA,Field,Regional Manager
+PJ091,C014,Travel & Tourism,Holiday Planner,Tourism,"Yatra, EaseMyTrip",Planning,Fresher,₹3–6 LPA,Hybrid,Travel Consultant
+PJ092,C014,Travel & Tourism,Destination Expert,Tourism,Airbnb Experiences,Communication,Entry Level,₹4–7 LPA,Hybrid,Tourism Consultant
+PJ093,C014,Travel & Tourism,Travel Operations Executive,Tourism,Cox & Kings,Operations,Entry Level,₹4–7 LPA,Office,Operations Manager
+PJ094,C014,Travel & Tourism,Airline Customer Service Executive,Aviation,"IndiGo, Air India",Customer Service,Fresher,₹4–8 LPA,Airport,Airport Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C015 – Fashion Design,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ095,C015,Fashion Design,Fashion Designer,Fashion,"Raymond, Manyavar, FabIndia",Creativity,Entry Level,₹5–12 LPA,Studio,Creative Director
+PJ096,C015,Fashion Design,Apparel Designer,Fashion,"Zara, H&M",Fashion Design,Entry Level,₹5–10 LPA,Office,Senior Designer
+PJ097,C015,Fashion Design,Textile Designer,Textile,"Arvind Mills, Raymond",Textile Knowledge,Entry Level,₹5–9 LPA,Office,Design Manager
+PJ098,C015,Fashion Design,Fashion Merchandiser,Retail,"Lifestyle, Pantaloons",Merchandising,Entry Level,₹5–9 LPA,Office,Merchandising Manager
+PJ099,C015,Fashion Design,Costume Designer,Entertainment,"T-Series, Dharma Productions",Creativity,Entry Level,₹6–12 LPA,Studio,Lead Costume Designer
+PJ100,C015,Fashion Design,Fashion Stylist,Fashion,"Myntra, AJIO",Styling,Entry Level,₹5–10 LPA,Hybrid,Fashion Consultant
+C016 – Graphic Design,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ101,C016,Graphic Design,Graphic Designer,Design,"Canva, Adobe, Pentagram","Photoshop, Illustrator, Creativity",Fresher,₹4–8 LPA,Hybrid,Senior Graphic Designer
+PJ102,C016,Graphic Design,UI Designer,IT,"TCS, Infosys, Accenture","Figma, UI Design",Entry Level,₹6–12 LPA,Hybrid,UI/UX Lead
+PJ103,C016,Graphic Design,Brand Designer,Marketing,"Ogilvy, Dentsu","Branding, Creativity",Entry Level,₹5–10 LPA,Office,Creative Director
+PJ104,C016,Graphic Design,Motion Graphics Designer,Media,"Zee, Disney Star","After Effects, Animation",Entry Level,₹6–12 LPA,Hybrid,Animation Lead
+PJ105,C016,Graphic Design,Visual Designer,Technology,"Google, Microsoft",Design Thinking,Entry Level,₹8–15 LPA,Hybrid,Design Manager
+PJ106,C016,Graphic Design,Creative Designer,Advertising,"WPP, Publicis",Graphic Design,Fresher,₹5–9 LPA,Office,Creative Head
+,,,,,,,,,,
+,,,,,,,,,,
+C017 – Interior Design,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ107,C017,Interior Design,Interior Designer,Architecture,"Livspace, HomeLane","AutoCAD, SketchUp",Fresher,₹5–10 LPA,Hybrid,Senior Interior Designer
+PJ108,C017,Interior Design,Space Planner,Real Estate,"DLF, Prestige",Planning,Entry Level,₹5–9 LPA,Office,Design Manager
+PJ109,C017,Interior Design,Furniture Designer,Furniture,"IKEA, Godrej Interio",Product Design,Entry Level,₹5–8 LPA,Office,Product Manager
+PJ110,C017,Interior Design,3D Visualizer,Design,"Livspace, Asian Paints","3D Max, V-Ray",Entry Level,₹4–8 LPA,Hybrid,Visualization Lead
+PJ111,C017,Interior Design,Design Consultant,Interior Design,Design Café,Client Communication,Entry Level,₹5–9 LPA,Hybrid,Senior Consultant
+PJ112,C017,Interior Design,Exhibition Designer,Events,"Wizcraft, Fountainhead",Creativity,Entry Level,₹5–9 LPA,Office,Creative Head
+,,,,,,,,,,
+,,,,,,,,,,
+C018 – Fine Arts,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ113,C018,Fine Arts,Illustrator,Publishing,"Amar Chitra Katha, Penguin",Drawing,Fresher,₹4–8 LPA,Hybrid,Art Director
+PJ114,C018,Fine Arts,Visual Artist,Art,Art Galleries,Creativity,Any,₹4–10 LPA,Flexible,Senior Artist
+PJ115,C018,Fine Arts,Art Director,Advertising,"Ogilvy, Lowe Lintas",Leadership,Experienced,₹10–20 LPA,Office,Creative Director
+PJ116,C018,Fine Arts,Art Teacher,Education,Private Schools,Teaching,Fresher,₹3–6 LPA,Office,Academic Coordinator
+PJ117,C018,Fine Arts,Animator,Animation,"Green Gold, Toonz",Animation,Entry Level,₹5–10 LPA,Hybrid,Animation Lead
+PJ118,C018,Fine Arts,Concept Artist,Gaming,"Ubisoft, Rockstar India",Illustration,Entry Level,₹6–12 LPA,Hybrid,Lead Concept Artist
+,,,,,,,,,,
+,,,,,,,,,,
+C019 – Chartered Accountancy (CA),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ119,C019,Chartered Accountancy (CA),Chartered Accountant,Finance,"Deloitte, EY, PwC, KPMG","Accounting, Taxation",Fresher,₹8–15 LPA,Office,Finance Director
+PJ120,C019,Chartered Accountancy (CA),Audit Manager,Audit,"Deloitte, Grant Thornton",Auditing,Experienced,₹12–25 LPA,Office,Partner
+PJ121,C019,Chartered Accountancy (CA),Tax Consultant,Finance,"EY, PwC",Taxation,Entry Level,₹8–16 LPA,Office,Tax Partner
+PJ122,C019,Chartered Accountancy (CA),Finance Manager,Corporate,"Reliance, Tata Group",Financial Management,Experienced,₹12–20 LPA,Office,CFO
+PJ123,C019,Chartered Accountancy (CA),Risk Consultant,Consulting,"Deloitte, EY",Risk Management,Entry Level,₹8–15 LPA,Hybrid,Senior Consultant
+PJ124,C019,Chartered Accountancy (CA),Investment Analyst,Banking,"JP Morgan, Goldman Sachs",Finance,Entry Level,₹10–18 LPA,Office,Investment Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C020 – Cost & Management Accounting (CMA),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ125,C020,Cost & Management Accounting (CMA),Cost Accountant,Manufacturing,"Tata Steel, JSW",Cost Accounting,Entry Level,₹6–12 LPA,Office,Finance Manager
+PJ126,C020,Cost & Management Accounting (CMA),Financial Controller,Corporate,"Reliance, Aditya Birla",Finance,Experienced,₹12–22 LPA,Office,CFO
+PJ127,C020,Cost & Management Accounting (CMA),Budget Analyst,Corporate,"Infosys, TCS",Budgeting,Entry Level,₹6–11 LPA,Office,Finance Head
+PJ128,C020,Cost & Management Accounting (CMA),Cost Auditor,Audit,"Deloitte, EY",Cost Audit,Entry Level,₹7–12 LPA,Office,Audit Manager
+PJ129,C020,Cost & Management Accounting (CMA),Financial Analyst,Finance,"Morgan Stanley, HSBC",Financial Analysis,Entry Level,₹7–14 LPA,Hybrid,Senior Analyst
+PJ130,C020,Cost & Management Accounting (CMA),Business Finance Executive,Corporate,"Amazon, Flipkart","Accounting, Finance",Fresher,₹5–10 LPA,Hybrid,Finance Manager
+,,,,,,,,,,
+C021 – Company Secretary (CS),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ131,C021,Company Secretary (CS),Company Secretary,Corporate,"Reliance, Tata Group, Infosys","Corporate Law, Compliance",Fresher,₹8–15 LPA,Office,Chief Company Secretary
+PJ132,C021,Company Secretary (CS),Compliance Officer,Banking,"HDFC Bank, ICICI Bank",Corporate Governance,Entry Level,₹7–12 LPA,Office,Compliance Head
+PJ133,C021,Company Secretary (CS),Legal & Compliance Executive,IT,"TCS, Wipro",Legal Drafting,Entry Level,₹6–10 LPA,Hybrid,Legal Manager
+PJ134,C021,Company Secretary (CS),Corporate Governance Consultant,Consulting,"Deloitte, EY, KPMG",Corporate Governance,Experienced,₹10–18 LPA,Hybrid,Senior Consultant
+PJ135,C021,Company Secretary (CS),Secretarial Executive,Manufacturing,"L&T, JSW Steel",Secretarial Practice,Fresher,₹5–9 LPA,Office,Corporate Affairs Manager
+PJ136,C021,Company Secretary (CS),Risk & Compliance Analyst,Finance,"PwC, Grant Thornton",Risk Analysis,Entry Level,₹7–13 LPA,Hybrid,Risk Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C022 – Digital Marketing Certification,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ137,C022,Digital Marketing Certification,Digital Marketing Executive,Marketing,"Google, Amazon, Flipkart","SEO, SEM, Social Media",Fresher,₹4–8 LPA,Hybrid,Digital Marketing Manager
+PJ138,C022,Digital Marketing Certification,SEO Specialist,Marketing,"WebFX, NP Digital",SEO,Entry Level,₹5–9 LPA,Remote,SEO Manager
+PJ139,C022,Digital Marketing Certification,Social Media Manager,Media,"Meta, Swiggy, Zomato",Social Media Marketing,Entry Level,₹5–10 LPA,Hybrid,Brand Manager
+PJ140,C022,Digital Marketing Certification,Content Marketing Executive,EdTech,"BYJU'S, Unacademy",Content Writing,Fresher,₹4–7 LPA,Remote,Content Manager
+PJ141,C022,Digital Marketing Certification,PPC Executive,Advertising,Google Partner Agencies,Google Ads,Entry Level,₹5–9 LPA,Hybrid,Performance Marketing Manager
+PJ142,C022,Digital Marketing Certification,Email Marketing Executive,E-Commerce,"Amazon, Myntra",Email Automation,Entry Level,₹4–8 LPA,Remote,CRM Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C023 – Event Management,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ143,C023,Event Management,Event Manager,Events,"Wizcraft, Percept",Event Planning,Entry Level,₹5–10 LPA,Field,Senior Event Manager
+PJ144,C023,Event Management,Wedding Planner,Events,"WedMeGood, ShaadiSaga",Client Management,Entry Level,₹5–12 LPA,Field,Event Director
+PJ145,C023,Event Management,Exhibition Coordinator,Exhibitions,Messe Frankfurt India,Coordination,Entry Level,₹4–8 LPA,Field,Exhibition Manager
+PJ146,C023,Event Management,Corporate Event Executive,Corporate,"TCS, Infosys",Communication,Fresher,₹4–7 LPA,Hybrid,Corporate Event Manager
+PJ147,C023,Event Management,Brand Activation Executive,Marketing,"Red Bull, PepsiCo",Marketing,Entry Level,₹5–9 LPA,Field,Brand Manager
+PJ148,C023,Event Management,Celebrity Management Executive,Entertainment,KWAN Entertainment,Networking,Entry Level,₹6–12 LPA,Field,Talent Manager
+,,,,,,,,,,
+,,,,,,,,,,
+C024 – Heritage Conservation,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ149,C024,Heritage Conservation,Heritage Consultant,Heritage,"INTACH, UNESCO Projects",Conservation,Entry Level,₹6–10 LPA,Hybrid,Heritage Manager
+PJ150,C024,Heritage Conservation,Conservation Specialist,Museums,"Salar Jung Museum, Indian Museum",Restoration,Entry Level,₹6–10 LPA,Office,Chief Conservator
+PJ151,C024,Heritage Conservation,Cultural Resource Manager,NGOs,Aga Khan Trust for Culture,Heritage Documentation,Entry Level,₹5–9 LPA,Field,Program Manager
+PJ152,C024,Heritage Conservation,Archaeological Research Associate,Research,Heritage India,Research,Entry Level,₹5–9 LPA,Field,Senior Researcher
+PJ153,C024,Heritage Conservation,Monument Conservation Consultant,Consulting,Conservation Architecture Firms,Documentation,Experienced,₹8–15 LPA,Hybrid,Project Director
+,,,,,,,,,,
+,,,,,,,,,,
+C025 – Museology,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+PJ154,C025,Museology,Museum Curator,Museums,"Salar Jung Museum, National Museum",Collection Management,Entry Level,₹5–10 LPA,Office,Chief Curator
+PJ155,C025,Museology,Museum Manager,Museums,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya,Leadership,Experienced,₹8–15 LPA,Office,Museum Director
+PJ156,C025,Museology,Exhibition Designer,Museums,"Science City, Private Museums",Exhibition Planning,Entry Level,₹5–9 LPA,Hybrid,Exhibition Head
+PJ157,C025,Museology,Collections Manager,Museums,Private Museums,Documentation,Entry Level,₹5–9 LPA,Office,Senior Collections Manager
+PJ158,C025,Museology,Heritage Education Officer,Heritage,"INTACH, Heritage Trusts",Public Speaking,Entry Level,₹5–8 LPA,Hybrid,Education Manager
+PJ159,C025,Museology,Museum Documentation Specialist,Museums,"National Museum, Private Museums",Cataloguing,Entry Level,₹4–8 LPA,Office,Documentation Head
+B001 – MBBS,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ001,B001,MBBS,General Physician,Healthcare,"Apollo Hospitals, Fortis, Aster DM Healthcare","Clinical Diagnosis, Patient Care",Fresher,₹8–15 LPA,Hospital,Senior Consultant
+BPJ002,B001,MBBS,Emergency Doctor,Healthcare,"Yashoda Hospitals, KIMS Hospitals",Emergency Medicine,Entry Level,₹10–18 LPA,Hospital,Emergency Specialist
+BPJ003,B001,MBBS,Medical Officer,Healthcare,"Apollo Hospitals, Manipal Hospitals",Clinical Skills,Entry Level,₹8–14 LPA,Hospital,Medical Director
+BPJ004,B001,MBBS,ICU Doctor,Healthcare,Narayana Health,Critical Care,Entry Level,₹10–18 LPA,Hospital,Critical Care Specialist
+BPJ005,B001,MBBS,Medical Consultant,Healthcare,Max Healthcare,"Diagnosis, Communication",Experienced,₹15–30 LPA,Hospital,Senior Consultant
+BPJ006,B001,MBBS,Clinical Research Associate,Clinical Research,"IQVIA, Parexel",Clinical Research,Entry Level,₹6–10 LPA,Hybrid,Clinical Research Manager
+BPJ007,B001,MBBS,Medical Advisor,Pharmaceutical,"Sun Pharma, Dr. Reddy's Laboratories",Medical Knowledge,Entry Level,₹10–18 LPA,Office,Medical Affairs Head
+,,,,,,,,,,
+,,,,,,,,,,
+B002 – BDS,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ008,B002,BDS,Dental Surgeon,Healthcare,"Clove Dental, Apollo Dental",Dentistry,Fresher,₹5–10 LPA,Clinic,Senior Dental Surgeon
+BPJ009,B002,BDS,Orthodontist,Dental Care,Clove Dental,Orthodontics,Experienced,₹10–20 LPA,Clinic,Specialist
+BPJ010,B002,BDS,Cosmetic Dentist,Dental Care,Sabka Dentist,Cosmetic Dentistry,Entry Level,₹6–12 LPA,Clinic,Cosmetic Specialist
+BPJ011,B002,BDS,Oral Surgeon,Healthcare,Apollo Dental,Oral Surgery,Experienced,₹10–20 LPA,Hospital,Chief Dental Surgeon
+BPJ012,B002,BDS,Clinical Dental Consultant,Healthcare,Clove Dental,Patient Care,Entry Level,₹5–10 LPA,Clinic,Regional Consultant
+BPJ013,B002,BDS,Dental Research Associate,Research,Dental Research Institutes,Research,Entry Level,₹5–8 LPA,Office,Research Scientist
+,,,,,,,,,,
+,,,,,,,,,,
+B003 – BAMS,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ014,B003,BAMS,Ayurvedic Doctor,Healthcare,"Patanjali Ayurveda, Kottakkal Arya Vaidya Sala",Ayurveda,Fresher,₹5–9 LPA,Clinic,Senior Ayurvedic Physician
+BPJ015,B003,BAMS,Wellness Consultant,Wellness,Himalaya Wellness,Patient Care,Entry Level,₹5–8 LPA,Clinic,Wellness Director
+BPJ016,B003,BAMS,Ayurvedic Consultant,Healthcare,Jiva Ayurveda,Diagnosis,Entry Level,₹5–9 LPA,Hybrid,Chief Consultant
+BPJ017,B003,BAMS,Medical Officer,Wellness,Patanjali Wellness Centres,Clinical Skills,Entry Level,₹5–8 LPA,Hospital,Medical Superintendent
+BPJ018,B003,BAMS,Clinical Research Associate,Research,Dabur Research Foundation,Clinical Research,Entry Level,₹5–8 LPA,Office,Research Manager
+BPJ019,B003,BAMS,Health Advisor,Wellness,Organic India,Communication,Fresher,₹4–7 LPA,Hybrid,Health Consultant
+,,,,,,,,,,
+,,,,,,,,,,
+B004 – BHMS,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ020,B004,BHMS,Homeopathic Doctor,Healthcare,Dr. Batra's Healthcare,Homeopathy,Fresher,₹5–9 LPA,Clinic,Senior Consultant
+BPJ021,B004,BHMS,Homeopathy Consultant,Healthcare,Homeocare International,Patient Care,Entry Level,₹5–8 LPA,Clinic,Chief Consultant
+BPJ022,B004,BHMS,Wellness Doctor,Wellness,Homeocare Clinics,Clinical Skills,Entry Level,₹5–8 LPA,Clinic,Wellness Head
+BPJ023,B004,BHMS,Clinical Research Associate,Research,Private Research Organizations,Research,Entry Level,₹5–8 LPA,Office,Research Manager
+BPJ024,B004,BHMS,Medical Advisor,Healthcare,Homeopathy Hospitals,Communication,Entry Level,₹6–9 LPA,Hybrid,Senior Medical Advisor
+BPJ025,B004,BHMS,Health Consultant,Wellness,Apollo Health Programs,Counseling,Fresher,₹4–7 LPA,Hybrid,Health Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B005 – BUMS,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ026,B005,BUMS,Unani Doctor,Healthcare,Hamdard Laboratories,Unani Medicine,Fresher,₹5–8 LPA,Clinic,Senior Physician
+BPJ027,B005,BUMS,Unani Consultant,Healthcare,Hamdard Wellness Centres,Patient Care,Entry Level,₹5–8 LPA,Clinic,Chief Consultant
+BPJ028,B005,BUMS,Wellness Consultant,Wellness,Herbal Wellness Centres,Communication,Entry Level,₹4–7 LPA,Hybrid,Wellness Manager
+BPJ029,B005,BUMS,Clinical Research Associate,Research,Herbal Research Institutes,Research,Entry Level,₹5–8 LPA,Office,Research Manager
+BPJ030,B005,BUMS,Medical Advisor,Healthcare,Hamdard Healthcare,Clinical Knowledge,Entry Level,₹5–8 LPA,Hybrid,Medical Director
+BPJ031,B005,BUMS,Health Consultant,Wellness,Alternative Medicine Centres,Counseling,Fresher,₹4–7 LPA,Hybrid,Senior Consultant
+B006 – B.Sc. Nursing,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ032,B006,B.Sc. Nursing,Staff Nurse,Healthcare,"Apollo Hospitals, Fortis Healthcare, Yashoda Hospitals",Patient Care,Fresher,₹3–6 LPA,Hospital,Nursing Supervisor
+BPJ033,B006,B.Sc. Nursing,ICU Nurse,Healthcare,"Narayana Health, Aster DM Healthcare",Critical Care,Entry Level,₹4–7 LPA,Hospital,ICU Incharge
+BPJ034,B006,B.Sc. Nursing,Operation Theatre Nurse,Healthcare,"KIMS Hospitals, Care Hospitals",Surgical Assistance,Entry Level,₹4–7 LPA,Hospital,OT Manager
+BPJ035,B006,B.Sc. Nursing,Emergency Nurse,Healthcare,Medicover Hospitals,Emergency Care,Entry Level,₹4–7 LPA,Hospital,Emergency Department Head
+BPJ036,B006,B.Sc. Nursing,Nurse Educator,Education,Nursing Colleges,Teaching,Experienced,₹5–8 LPA,College,Principal
+BPJ037,B006,B.Sc. Nursing,Home Healthcare Nurse,Healthcare,Portea Medical,Patient Care,Fresher,₹3–6 LPA,Field,Nursing Coordinator
+,,,,,,,,,,
+,,,,,,,,,,
+B007 – Bachelor of Pharmacy (B.Pharm),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ038,B007,Bachelor of Pharmacy (B.Pharm),Pharmacist,Pharmaceutical,"Apollo Pharmacy, MedPlus",Drug Knowledge,Fresher,₹3–6 LPA,Store/Hospital,Pharmacy Manager
+BPJ039,B007,Bachelor of Pharmacy (B.Pharm),Production Executive,Pharmaceutical,"Sun Pharma, Cipla",Manufacturing,Entry Level,₹4–8 LPA,Plant,Production Manager
+BPJ040,B007,Bachelor of Pharmacy (B.Pharm),Quality Control Analyst,Pharmaceutical,"Dr. Reddy's Laboratories, Lupin",Quality Testing,Entry Level,₹4–8 LPA,Laboratory,QC Manager
+BPJ041,B007,Bachelor of Pharmacy (B.Pharm),Medical Representative,Pharmaceutical,"Abbott, Pfizer",Communication,Fresher,₹4–8 LPA,Field,Regional Sales Manager
+BPJ042,B007,Bachelor of Pharmacy (B.Pharm),Drug Safety Associate,Clinical Research,"IQVIA, Syneos Health",Pharmacovigilance,Entry Level,₹5–9 LPA,Hybrid,Drug Safety Manager
+BPJ043,B007,Bachelor of Pharmacy (B.Pharm),Regulatory Affairs Executive,Pharmaceutical,Aurobindo Pharma,Regulatory Affairs,Entry Level,₹5–9 LPA,Office,Regulatory Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B008 – Pharm.D,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ044,B008,Pharm.D,Clinical Pharmacist,Healthcare,"Apollo Hospitals, Fortis Healthcare",Clinical Pharmacy,Entry Level,₹5–9 LPA,Hospital,Chief Pharmacist
+BPJ045,B008,Pharm.D,Hospital Pharmacist,Healthcare,Yashoda Hospitals,Patient Counseling,Fresher,₹4–8 LPA,Hospital,Pharmacy Manager
+BPJ046,B008,Pharm.D,Pharmacovigilance Associate,Clinical Research,"IQVIA, Parexel",Drug Safety,Entry Level,₹6–10 LPA,Hybrid,Pharmacovigilance Manager
+BPJ047,B008,Pharm.D,Clinical Research Associate,Clinical Research,"ICON PLC, Syneos Health",Clinical Trials,Entry Level,₹6–10 LPA,Hybrid,Clinical Project Manager
+BPJ048,B008,Pharm.D,Medical Writer,Healthcare,Indegene,Scientific Writing,Entry Level,₹6–10 LPA,Remote,Medical Writing Lead
+BPJ049,B008,Pharm.D,Medical Science Liaison,Pharmaceutical,"Pfizer, Novartis",Clinical Communication,Experienced,₹10–18 LPA,Hybrid,Medical Affairs Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B009 – Bachelor of Physiotherapy (BPT),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ050,B009,Bachelor of Physiotherapy (BPT),Physiotherapist,Healthcare,"Apollo Hospitals, Fortis Healthcare",Rehabilitation,Fresher,₹4–7 LPA,Hospital,Senior Physiotherapist
+BPJ051,B009,Bachelor of Physiotherapy (BPT),Sports Physiotherapist,Sports,"JSW Sports, SportsFit",Sports Rehabilitation,Entry Level,₹5–9 LPA,Field,Head Physiotherapist
+BPJ052,B009,Bachelor of Physiotherapy (BPT),Neuro Physiotherapist,Healthcare,Medicover Hospitals,Neurological Rehabilitation,Entry Level,₹5–9 LPA,Hospital,Rehabilitation Head
+BPJ053,B009,Bachelor of Physiotherapy (BPT),Orthopedic Physiotherapist,Healthcare,Yashoda Hospitals,Orthopedic Care,Entry Level,₹5–8 LPA,Hospital,Senior Consultant
+BPJ054,B009,Bachelor of Physiotherapy (BPT),Rehabilitation Therapist,Rehabilitation,Portea Medical,Therapy Planning,Entry Level,₹4–7 LPA,Field,Rehabilitation Manager
+BPJ055,B009,Bachelor of Physiotherapy (BPT),Physiotherapy Consultant,Healthcare,Aster DM Healthcare,Patient Care,Experienced,₹6–12 LPA,Hybrid,Clinical Director
+,,,,,,,,,,
+,,,,,,,,,,
+B010 – B.Sc. Biotechnology,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ056,B010,B.Sc. Biotechnology,Biotechnologist,Biotechnology,"Biocon, Bharat Biotech",Biotechnology,Entry Level,₹5–9 LPA,Laboratory,Senior Scientist
+BPJ057,B010,B.Sc. Biotechnology,Research Associate,Research,"Syngene, Thermo Fisher Scientific",Research,Entry Level,₹5–10 LPA,Laboratory,Research Scientist
+BPJ058,B010,B.Sc. Biotechnology,Quality Control Executive,Biotechnology,Dr. Reddy's Laboratories,Quality Control,Entry Level,₹4–8 LPA,Laboratory,QC Manager
+BPJ059,B010,B.Sc. Biotechnology,Production Executive,Biotechnology,Serum Institute of India,Manufacturing,Entry Level,₹5–9 LPA,Plant,Production Manager
+BPJ060,B010,B.Sc. Biotechnology,Clinical Data Associate,Clinical Research,IQVIA,Clinical Data Management,Entry Level,₹5–9 LPA,Hybrid,Clinical Data Manager
+BPJ061,B010,B.Sc. Biotechnology,Technical Sales Executive,Biotechnology,Merck Life Science,"Product Knowledge, Sales",Fresher,₹4–8 LPA,Field,Regional Sales Manager
+B011 – B.Sc. Microbiology,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ062,B011,B.Sc. Microbiology,Microbiologist,Biotechnology,"Biocon, Bharat Biotech","Laboratory Skills, Microbiology",Entry Level,₹4–8 LPA,Laboratory,Senior Microbiologist
+BPJ063,B011,B.Sc. Microbiology,Quality Control Analyst,Pharmaceutical,"Cipla, Lupin",Quality Testing,Entry Level,₹4–7 LPA,Laboratory,QC Manager
+BPJ064,B011,B.Sc. Microbiology,Research Associate,Research,"Syngene, Thermo Fisher Scientific",Research,Entry Level,₹5–9 LPA,Laboratory,Research Scientist
+BPJ065,B011,B.Sc. Microbiology,Food Microbiologist,Food Industry,"Nestlé India, Amul",Food Safety,Entry Level,₹4–8 LPA,Laboratory,Food Safety Manager
+BPJ066,B011,B.Sc. Microbiology,Clinical Laboratory Executive,Diagnostics,"Dr. Lal PathLabs, Metropolis Healthcare",Clinical Testing,Entry Level,₹4–7 LPA,Laboratory,Laboratory Manager
+BPJ067,B011,B.Sc. Microbiology,Production Executive,Pharmaceutical,"Aurobindo Pharma, Sun Pharma",Manufacturing,Entry Level,₹4–8 LPA,Plant,Production Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B012 – B.Sc. Biochemistry,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ068,B012,B.Sc. Biochemistry,Biochemist,Pharmaceutical,"Dr. Reddy's Laboratories, Cipla",Laboratory Analysis,Entry Level,₹4–8 LPA,Laboratory,Senior Biochemist
+BPJ069,B012,B.Sc. Biochemistry,Research Associate,Biotechnology,"Biocon, Syngene",Research,Entry Level,₹5–9 LPA,Laboratory,Research Scientist
+BPJ070,B012,B.Sc. Biochemistry,Quality Assurance Executive,Pharmaceutical,"Sun Pharma, Lupin",QA Testing,Entry Level,₹4–8 LPA,Laboratory,QA Manager
+BPJ071,B012,B.Sc. Biochemistry,Clinical Laboratory Executive,Diagnostics,"Thyrocare, Metropolis Healthcare",Laboratory Skills,Entry Level,₹4–7 LPA,Laboratory,Lab Manager
+BPJ072,B012,B.Sc. Biochemistry,Medical Laboratory Scientist,Healthcare,"Apollo Hospitals, Fortis Healthcare",Clinical Diagnostics,Entry Level,₹5–8 LPA,Hospital,Senior Scientist
+BPJ073,B012,B.Sc. Biochemistry,Technical Executive,Biotechnology,Thermo Fisher Scientific,Instrument Handling,Entry Level,₹5–8 LPA,Office/Lab,Technical Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B013 – B.Sc. Genetics,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ074,B013,B.Sc. Genetics,Genetic Counselor,Healthcare,"MedGenome, Strand Life Sciences","Genetics, Counseling",Entry Level,₹5–9 LPA,Hospital,Senior Genetic Counselor
+BPJ075,B013,B.Sc. Genetics,Genomics Research Associate,Biotechnology,"MedGenome, MapmyGenome",Genomics,Entry Level,₹6–10 LPA,Laboratory,Research Scientist
+BPJ076,B013,B.Sc. Genetics,Molecular Biology Executive,Biotechnology,"Syngene, Biocon",Molecular Biology,Entry Level,₹5–9 LPA,Laboratory,Molecular Biology Lead
+BPJ077,B013,B.Sc. Genetics,Clinical Research Associate,Clinical Research,"IQVIA, Parexel",Clinical Research,Entry Level,₹6–10 LPA,Hybrid,Clinical Project Manager
+BPJ078,B013,B.Sc. Genetics,Laboratory Scientist,Diagnostics,Neuberg Diagnostics,DNA Testing,Entry Level,₹5–9 LPA,Laboratory,Laboratory Manager
+BPJ079,B013,B.Sc. Genetics,Bioinformatics Associate,Bioinformatics,"Illumina India, Eurofins",Bioinformatics,Entry Level,₹6–11 LPA,Hybrid,Bioinformatics Scientist
+,,,,,,,,,,
+,,,,,,,,,,
+B014 – B.Sc. Zoology,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ080,B014,B.Sc. Zoology,Wildlife Biologist,Wildlife,"WWF India, Wildlife Trust of India",Wildlife Conservation,Entry Level,₹5–8 LPA,Field,Senior Wildlife Biologist
+BPJ081,B014,B.Sc. Zoology,Environmental Consultant,Environment,"ERM India, AECOM",Ecology,Entry Level,₹5–9 LPA,Hybrid,Environmental Manager
+BPJ082,B014,B.Sc. Zoology,Research Associate,Research,Nature Conservation Foundation,Research,Entry Level,₹5–8 LPA,Field,Senior Researcher
+BPJ083,B014,B.Sc. Zoology,Laboratory Executive,Biotechnology,Biocon,Laboratory Skills,Entry Level,₹4–7 LPA,Laboratory,Laboratory Manager
+BPJ084,B014,B.Sc. Zoology,Animal Care Specialist,Veterinary,"Mars Petcare, Vetic",Animal Care,Entry Level,₹4–7 LPA,Field,Veterinary Operations Manager
+BPJ085,B014,B.Sc. Zoology,Ecology Consultant,Environment,Environmental Consulting Firms,Environmental Science,Entry Level,₹5–9 LPA,Hybrid,Senior Consultant
+,,,,,,,,,,
+,,,,,,,,,,
+B015 – B.Sc. Botany,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ086,B015,B.Sc. Botany,Botanist,Agriculture,"UPL Ltd., Bayer Crop Science",Plant Science,Entry Level,₹4–8 LPA,Field/Lab,Senior Botanist
+BPJ087,B015,B.Sc. Botany,Plant Research Associate,Biotechnology,"Syngenta, Corteva Agriscience",Plant Research,Entry Level,₹5–9 LPA,Laboratory,Research Scientist
+BPJ088,B015,B.Sc. Botany,Seed Quality Analyst,Agriculture,"Advanta Seeds, Nuziveedu Seeds",Seed Testing,Entry Level,₹4–7 LPA,Laboratory,Seed Quality Manager
+BPJ089,B015,B.Sc. Botany,Environmental Consultant,Environment,"AECOM, ERM India",Ecology,Entry Level,₹5–8 LPA,Hybrid,Environmental Manager
+BPJ090,B015,B.Sc. Botany,Nursery Manager,Horticulture,"Kadiyam Nurseries, Private Nurseries",Plant Management,Entry Level,₹4–7 LPA,Field,Regional Nursery Manager
+BPJ091,B015,B.Sc. Botany,Research Assistant,Biotechnology,"Biocon, Syngene",Research,Entry Level,₹5–8 LPA,Laboratory,Senior Research Associate
+B016 – B.Sc. Agriculture,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ092,B016,B.Sc. Agriculture,Agriculture Officer,Agriculture,"ITC Limited, Coromandel International",Crop Management,Entry Level,₹4–8 LPA,Field,Senior Agriculture Manager
+BPJ093,B016,B.Sc. Agriculture,Agronomist,Agriculture,"Bayer Crop Science, Syngenta",Agronomy,Entry Level,₹5–9 LPA,Field,Chief Agronomist
+BPJ094,B016,B.Sc. Agriculture,Seed Production Officer,Seed Industry,"Nuziveedu Seeds, Advanta Seeds",Seed Technology,Entry Level,₹4–8 LPA,Field,Production Manager
+BPJ095,B016,B.Sc. Agriculture,Farm Manager,Agriculture,Godrej Agrovet,Farm Management,Entry Level,₹5–9 LPA,Field,Regional Farm Manager
+BPJ096,B016,B.Sc. Agriculture,Quality Assurance Executive,Food & Agriculture,"Nestlé India, Britannia",Quality Assurance,Entry Level,₹4–8 LPA,Plant,QA Manager
+BPJ097,B016,B.Sc. Agriculture,Agricultural Sales Executive,Agribusiness,"UPL Ltd., Mahindra Agri","Sales, Communication",Fresher,₹4–7 LPA,Field,Regional Sales Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B017 – B.Sc. Horticulture,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ098,B017,B.Sc. Horticulture,Horticulture Executive,Agriculture,Jain Irrigation Systems,Plant Care,Entry Level,₹4–8 LPA,Field,Horticulture Manager
+BPJ099,B017,B.Sc. Horticulture,Landscape Designer,Landscaping,"GreenScapes, Landscape India",Landscape Design,Entry Level,₹4–8 LPA,Field,Design Head
+BPJ100,B017,B.Sc. Horticulture,Nursery Manager,Horticulture,Kadiyam Nurseries,Nursery Management,Entry Level,₹4–7 LPA,Field,Regional Nursery Manager
+BPJ101,B017,B.Sc. Horticulture,Floriculture Officer,Floriculture,Ferns N Petals,Floriculture,Entry Level,₹4–8 LPA,Field,Floriculture Manager
+BPJ102,B017,B.Sc. Horticulture,Greenhouse Supervisor,Agriculture,Netafim India,Greenhouse Technology,Entry Level,₹5–9 LPA,Field,Operations Manager
+BPJ103,B017,B.Sc. Horticulture,Plantation Executive,Plantation,"Tata Coffee, Tata Tea",Plantation Management,Entry Level,₹5–8 LPA,Field,Estate Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B018 – B.V.Sc. & Animal Husbandry,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ104,B018,B.V.Sc. & Animal Husbandry,Veterinary Doctor,Veterinary,"Mars Petcare, Vetic",Animal Care,Entry Level,₹6–10 LPA,Clinic,Senior Veterinary Doctor
+BPJ105,B018,B.V.Sc. & Animal Husbandry,Livestock Consultant,Dairy,"Amul, Hatsun Agro",Livestock Management,Entry Level,₹5–9 LPA,Field,Regional Consultant
+BPJ106,B018,B.V.Sc. & Animal Husbandry,Veterinary Surgeon,Healthcare,Blue Cross Veterinary Hospitals,Surgery,Experienced,₹8–15 LPA,Hospital,Chief Veterinary Surgeon
+BPJ107,B018,B.V.Sc. & Animal Husbandry,Animal Nutrition Officer,Animal Feed,Godrej Agrovet,Animal Nutrition,Entry Level,₹5–9 LPA,Field,Nutrition Manager
+BPJ108,B018,B.V.Sc. & Animal Husbandry,Dairy Farm Manager,Dairy,"Heritage Foods, Amul",Farm Management,Entry Level,₹5–8 LPA,Field,Operations Manager
+BPJ109,B018,B.V.Sc. & Animal Husbandry,Veterinary Consultant,Healthcare,Private Veterinary Clinics,Diagnosis,Experienced,₹7–12 LPA,Clinic,Veterinary Director
+,,,,,,,,,,
+,,,,,,,,,,
+B019 – B.Sc. Forensic Science,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ110,B019,B.Sc. Forensic Science,Forensic Analyst,Forensic Services,Truth Labs,Crime Investigation,Entry Level,₹5–9 LPA,Laboratory,Senior Forensic Analyst
+BPJ111,B019,B.Sc. Forensic Science,DNA Analyst,Diagnostics,MedGenome,DNA Analysis,Entry Level,₹6–10 LPA,Laboratory,DNA Lab Manager
+BPJ112,B019,B.Sc. Forensic Science,Toxicology Analyst,Pharmaceutical,Dr. Reddy's Laboratories,Toxicology,Entry Level,₹5–9 LPA,Laboratory,Toxicology Manager
+BPJ113,B019,B.Sc. Forensic Science,Digital Forensic Analyst,Cyber Security,"KPMG India, Deloitte",Digital Investigation,Entry Level,₹6–12 LPA,Hybrid,Digital Forensics Lead
+BPJ114,B019,B.Sc. Forensic Science,Quality Analyst,Laboratory,Eurofins Scientific,Laboratory Testing,Entry Level,₹5–8 LPA,Laboratory,Quality Manager
+BPJ115,B019,B.Sc. Forensic Science,Forensic Consultant,Consulting,"EY, Deloitte",Analytical Skills,Experienced,₹8–15 LPA,Hybrid,Senior Consultant
+,,,,,,,,,,
+,,,,,,,,,,
+B020 – B.Sc. Food Technology,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ116,B020,B.Sc. Food Technology,Food Technologist,Food Industry,"Nestlé India, ITC Foods",Food Processing,Entry Level,₹5–9 LPA,Plant,Production Manager
+BPJ117,B020,B.Sc. Food Technology,Quality Assurance Executive,Food Industry,"Britannia, Parle",Food Safety,Entry Level,₹5–8 LPA,Plant,QA Manager
+BPJ118,B020,B.Sc. Food Technology,Production Executive,Manufacturing,"Amul, Mother Dairy",Manufacturing,Entry Level,₹5–9 LPA,Plant,Production Head
+BPJ119,B020,B.Sc. Food Technology,Food Safety Executive,Food Industry,"Haldiram's, MTR Foods","HACCP, Food Safety",Entry Level,₹5–8 LPA,Plant,Food Safety Manager
+BPJ120,B020,B.Sc. Food Technology,Research Associate,Research,CSIR-supported Food Research Companies,Research,Entry Level,₹5–9 LPA,Laboratory,Research Scientist
+BPJ121,B020,B.Sc. Food Technology,Product Development Executive,Food Industry,"PepsiCo India, Coca-Cola India",Product Development,Entry Level,₹6–10 LPA,Office,Product Development Manager
+B021 – B.Sc. Nutrition & Dietetics,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ122,B021,B.Sc. Nutrition & Dietetics,Clinical Dietitian,Healthcare,"Apollo Hospitals, Fortis Healthcare",Nutrition Planning,Entry Level,₹4–8 LPA,Hospital,Chief Dietitian
+BPJ123,B021,B.Sc. Nutrition & Dietetics,Nutrition Consultant,Wellness,"HealthifyMe, Cult.fit",Diet Planning,Entry Level,₹5–9 LPA,Hybrid,Senior Nutrition Consultant
+BPJ124,B021,B.Sc. Nutrition & Dietetics,Sports Nutritionist,Sports,"JSW Sports, Cult.fit",Sports Nutrition,Entry Level,₹5–10 LPA,Hybrid,Head Sports Nutritionist
+BPJ125,B021,B.Sc. Nutrition & Dietetics,Wellness Coach,Wellness,"Tata 1mg, HealthifyMe",Counseling,Fresher,₹4–7 LPA,Hybrid,Wellness Manager
+BPJ126,B021,B.Sc. Nutrition & Dietetics,Food Quality Executive,Food Industry,"Nestlé India, Britannia",Food Safety,Entry Level,₹5–8 LPA,Plant,Quality Manager
+BPJ127,B021,B.Sc. Nutrition & Dietetics,Public Health Nutrition Consultant,NGO/Healthcare,"PATH India, CARE India",Public Health,Experienced,₹6–10 LPA,Field,Program Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B022 – B.Sc. Medical Laboratory Technology (MLT),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ128,B022,B.Sc. Medical Laboratory Technology (MLT),Medical Laboratory Technologist,Diagnostics,"Dr. Lal PathLabs, Metropolis Healthcare",Laboratory Testing,Entry Level,₹4–7 LPA,Laboratory,Laboratory Manager
+BPJ129,B022,B.Sc. Medical Laboratory Technology (MLT),Pathology Technician,Healthcare,"Apollo Hospitals, Fortis Healthcare",Pathology Testing,Entry Level,₹4–7 LPA,Hospital,Senior Technician
+BPJ130,B022,B.Sc. Medical Laboratory Technology (MLT),Laboratory Quality Executive,Diagnostics,Thyrocare,Quality Assurance,Entry Level,₹5–8 LPA,Laboratory,QA Manager
+BPJ131,B022,B.Sc. Medical Laboratory Technology (MLT),Clinical Laboratory Executive,Healthcare,Yashoda Hospitals,Clinical Diagnostics,Entry Level,₹4–8 LPA,Hospital,Laboratory Supervisor
+BPJ132,B022,B.Sc. Medical Laboratory Technology (MLT),Blood Bank Technologist,Healthcare,Red Cross Blood Bank,Blood Banking,Entry Level,₹4–7 LPA,Hospital,Blood Bank Manager
+BPJ133,B022,B.Sc. Medical Laboratory Technology (MLT),Research Laboratory Associate,Research,"Syngene, Biocon",Research,Entry Level,₹5–9 LPA,Laboratory,Research Scientist
+,,,,,,,,,,
+,,,,,,,,,,
+B023 – B.Sc. Radiology & Imaging Technology,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ134,B023,B.Sc. Radiology & Imaging Technology,Radiology Technologist,Healthcare,"Apollo Hospitals, Aster DM Healthcare",Medical Imaging,Entry Level,₹4–8 LPA,Hospital,Chief Radiology Technologist
+BPJ135,B023,B.Sc. Radiology & Imaging Technology,MRI Technician,Healthcare,Fortis Healthcare,MRI Operations,Entry Level,₹5–9 LPA,Hospital,MRI Department Head
+BPJ136,B023,B.Sc. Radiology & Imaging Technology,CT Scan Technologist,Healthcare,Yashoda Hospitals,CT Scan Operation,Entry Level,₹5–9 LPA,Hospital,Imaging Manager
+BPJ137,B023,B.Sc. Radiology & Imaging Technology,Diagnostic Imaging Executive,Diagnostics,Vijaya Diagnostic Centre,Imaging Equipment,Entry Level,₹5–8 LPA,Diagnostic Centre,Centre Manager
+BPJ138,B023,B.Sc. Radiology & Imaging Technology,X-Ray Technologist,Healthcare,Care Hospitals,X-Ray Techniques,Entry Level,₹4–7 LPA,Hospital,Senior Technologist
+BPJ139,B023,B.Sc. Radiology & Imaging Technology,Application Specialist,Medical Equipment,"Siemens Healthineers, GE HealthCare",Equipment Training,Experienced,₹8–14 LPA,Hybrid,Product Specialist
+,,,,,,,,,,
+,,,,,,,,,,
+B024 – B.Sc. Operation Theatre Technology (OTT),,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ140,B024,B.Sc. Operation Theatre Technology (OTT),Operation Theatre Technologist,Healthcare,"Apollo Hospitals, KIMS Hospitals",Surgical Assistance,Entry Level,₹4–7 LPA,Hospital,OT Manager
+BPJ141,B024,B.Sc. Operation Theatre Technology (OTT),Surgical Assistant,Healthcare,Fortis Healthcare,OT Equipment Handling,Entry Level,₹4–7 LPA,Hospital,Senior Surgical Assistant
+BPJ142,B024,B.Sc. Operation Theatre Technology (OTT),OT Executive,Healthcare,Narayana Health,Operation Theatre Management,Entry Level,₹4–8 LPA,Hospital,OT Supervisor
+BPJ143,B024,B.Sc. Operation Theatre Technology (OTT),Anaesthesia Technician,Healthcare,Yashoda Hospitals,Anaesthesia Support,Entry Level,₹5–8 LPA,Hospital,Chief Anaesthesia Technician
+BPJ144,B024,B.Sc. Operation Theatre Technology (OTT),Emergency Care Technician,Healthcare,Aster DM Healthcare,Emergency Response,Entry Level,₹4–7 LPA,Hospital,Emergency Department Supervisor
+BPJ145,B024,B.Sc. Operation Theatre Technology (OTT),Medical Equipment Executive,Medical Devices,"Philips Healthcare, Medtronic",Equipment Handling,Entry Level,₹5–9 LPA,Hybrid,Technical Manager
+,,,,,,,,,,
+,,,,,,,,,,
+B025 – B.Sc. Optometry,,,,,,,,,,
+,,,,,,,,,,
+Job_ID,Course_ID,Course_Name,Job_Title,Industry,Top_Companies,Required_Skills,Experience_Level,Average_Salary,Work_Mode,Career_Growth
+BPJ146,B025,B.Sc. Optometry,Optometrist,Eye Care,"Lenskart, Titan Eye+",Eye Examination,Entry Level,₹4–8 LPA,Clinic,Chief Optometrist
+BPJ147,B025,B.Sc. Optometry,Vision Care Specialist,Healthcare,Dr. Agarwal's Eye Hospital,Vision Assessment,Entry Level,₹4–8 LPA,Hospital,Vision Care Manager
+BPJ148,B025,B.Sc. Optometry,Contact Lens Specialist,Optical Retail,Lenskart,Contact Lens Fitting,Entry Level,₹4–7 LPA,Clinic,Senior Specialist
+BPJ149,B025,B.Sc. Optometry,Ophthalmic Assistant,Healthcare,Centre for Sight,Ophthalmic Care,Entry Level,₹4–7 LPA,Hospital,Ophthalmic Supervisor
+BPJ150,B025,B.Sc. Optometry,Clinical Optometrist,Eye Care,Sankara Eye Hospital,Patient Care,Entry Level,₹5–9 LPA,Hospital,Clinical Head
+BPJ151,B025,B.Sc. Optometry,Product Specialist,Medical Devices,"Carl Zeiss India, EssilorLuxottica",Product Knowledge,Experienced,₹6–12 LPA,Hybrid,Regional Product Manager

@@ -1,0 +1,130 @@
+﻿University_ID,Course_ID,Course_Name,University_Name,University_Type,State,Admission_Mode,Entrance_Exam,Eligibility,Duration
+U001,C001,B.A. (History),University of Delhi,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U002,C001,B.A. (History),Banaras Hindu University,Central,Uttar Pradesh,Entrance,CUET UG,10+2,3 Years
+U003,C001,B.A. (History),Osmania University,State,Telangana,Merit,Merit,10+2,3 Years
+U004,C002,B.A. (Political Science),University of Delhi,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U005,C002,B.A. (Political Science),Jamia Millia Islamia,Central,Delhi,Entrance,CUET UG / University Admission,10+2,3 Years
+U006,C002,B.A. (Political Science),Andhra University,State,Andhra Pradesh,Merit,Merit,10+2,3 Years
+U007,C003,B.A. (Economics),University of Delhi,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U008,C003,B.A. (Economics),Christ University,Private,Karnataka,Entrance,University Entrance,10+2,3 Years
+U009,C003,B.A. (Economics),Loyola College,Autonomous,Tamil Nadu,Merit,Merit,10+2,3 Years
+U010,C004,B.Com,Shri Ram College of Commerce,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U011,C004,B.Com,Christ University,Private,Karnataka,Entrance,University Entrance,10+2,3 Years
+U012,C004,B.Com,Andhra University,State,Andhra Pradesh,Merit,Merit,10+2,3 Years
+U013,C005,B.Com (Honours),Hindu College,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U014,C005,B.Com (Honours),Hansraj College,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U015,C005,B.Com (Honours),Christ University,Private,Karnataka,Entrance,University Entrance,10+2,3 Years
+U016,C006,BBA,Christ University,Private,Karnataka,Entrance,University Entrance,10+2,3 Years
+U017,C006,BBA,Symbiosis Centre for Management Studies,Private,Maharashtra,Entrance,SET,10+2,3 Years
+U018,C006,BBA,ICFAI University,Private,Telangana,Entrance,University Entrance,10+2,3 Years
+U019,C007,BMS,Shaheed Sukhdev College of Business Studies,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U020,C007,BMS,Christ University,Private,Karnataka,Entrance,University Entrance,10+2,3 Years
+U021,C008,BA LLB,National Law School of India University,Public,Karnataka,Entrance,CLAT,10+2,5 Years
+U022,C008,BA LLB,NALSAR University of Law,State,Telangana,Entrance,CLAT,10+2,5 Years
+U023,C008,BA LLB,National Law University Delhi,State,Delhi,Entrance,AILET,10+2,5 Years
+U024,C009,Bachelor of Social Work,Tata Institute of Social Sciences,Deemed,Maharashtra,Entrance,CUET UG / Institute Admission,10+2,3 Years
+U025,C009,Bachelor of Social Work,Madras School of Social Work,Autonomous,Tamil Nadu,Merit,Merit,10+2,3 Years
+U026,C010,Bachelor of Public Administration,University of Madras,State,Tamil Nadu,Merit,Merit,10+2,3 Years
+U027,C010,Bachelor of Public Administration,Osmania University,State,Telangana,Merit,Merit,10+2,3 Years
+U028,C011,B.A. International Relations,Jindal Global University,Private,Haryana,Entrance,JGU Entrance,10+2,3 Years
+U029,C011,B.A. International Relations,University of Delhi,Central,Delhi,Entrance,CUET UG,10+2,3 Years
+U030,C012,BJMC,Guru Gobind Singh Indraprastha University,State,Delhi,Entrance,CUET UG / University Admission,10+2,3 Years
+U031,C012,BJMC,Christ University,Private,Karnataka,Entrance,University Entrance,10+2,3 Years
+U032,C013,Hotel Management,"Institute of Hotel Management (IHM), Pusa",Government,Delhi,Entrance,NCHM JEE,10+2,4 Years
+U033,C013,Hotel Management,Welcomgroup Graduate School of Hotel Administration,Private,Karnataka,Entrance,University Entrance,10+2,4 Years
+U034,C014,Travel & Tourism,Indian Institute of Tourism and Travel Management,Government,Uttar Pradesh,Entrance,Institute Admission,10+2,3 Years
+U035,C014,Travel & Tourism,Amity University,Private,Uttar Pradesh,Merit / Entrance,University Entrance,10+2,3 Years
+U036,C015,Fashion Design,National Institute of Fashion Technology,Government,Multiple States,Entrance,NIFT Entrance Exam,10+2,4 Years
+U037,C015,Fashion Design,Pearl Academy,Private,Multiple States,Entrance,Pearl Entrance,10+2,4 Years
+U038,C016,Graphic Design,National Institute of Design,Government,Gujarat,Entrance,NID DAT,10+2,4 Years
+U039,C016,Graphic Design,MIT Institute of Design,Private,Maharashtra,Entrance,MIT DAT,10+2,4 Years
+U040,C017,Interior Design,CEPT University,Private,Gujarat,Entrance,University Entrance,10+2,4 Years
+U041,C017,Interior Design,Pearl Academy,Private,Multiple States,Entrance,Pearl Entrance,10+2,4 Years
+U042,C018,Fine Arts,Banaras Hindu University,Central,Uttar Pradesh,Entrance,CUET UG / University Admission,10+2,4 Years
+U043,C018,Fine Arts,MS University of Baroda,State,Gujarat,Entrance,University Admission,10+2,4 Years
+U044,C019,Chartered Accountancy (CA),Institute of Chartered Accountants of India,Professional Body,India,Entrance,CA Foundation,10+2,4–5 Years
+U045,C020,Cost & Management Accounting (CMA),Institute of Cost Accountants of India,Professional Body,India,Entrance,CMA Foundation,10+2,3–4 Years
+U046,C021,Company Secretary (CS),Institute of Company Secretaries of India,Professional Body,India,Entrance,CSEET,10+2,3–4 Years
+U047,C022,Digital Marketing Certification,NIIT,Private,Multiple States,Open Admission,None,10+2,3–12 Months
+U048,C022,Digital Marketing Certification,upGrad,Private,Online,Open Admission,None,10+2,3–12 Months
+U049,C023,Event Management,National Academy of Event Management & Development,Private,Maharashtra,Merit,Merit,10+2,1–3 Years
+U050,C024,Heritage Conservation,School of Planning and Architecture,Government,Delhi,Entrance,University Admission,Graduation,1–2 Years
+U051,C025,Museology,University of Calcutta,State,West Bengal,Merit / Entrance,University Admission,Graduation,1–2 Years
+University_ID,Course_ID,Course_Name,University_Name,University_Type,State,Admission_Mode,Entrance_Exam,Eligibility,Duration
+U052,B001,MBBS,AIIMS New Delhi,Institute of National Importance,Delhi,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U053,B001,MBBS,"Christian Medical College, Vellore",Private,Tamil Nadu,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U054,B001,MBBS,JIPMER,Institute of National Importance,Puducherry,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U055,B002,BDS,Maulana Azad Institute of Dental Sciences,Government,Delhi,Entrance,NEET UG,10+2 (BiPC),5 Years
+U056,B002,BDS,Manipal College of Dental Sciences,Private,Karnataka,Entrance,NEET UG,10+2 (BiPC),5 Years
+U057,B002,BDS,SRM Dental College,Private,Tamil Nadu,Entrance,NEET UG,10+2 (BiPC),5 Years
+U058,B003,BAMS,Banaras Hindu University,Central,Uttar Pradesh,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U059,B003,BAMS,Gujarat Ayurved University,State,Gujarat,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U060,B003,BAMS,National Institute of Ayurveda,Deemed,Rajasthan,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U061,B004,BHMS,National Institute of Homoeopathy,Government,West Bengal,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U062,B004,BHMS,Dr. MGR Medical University,State,Tamil Nadu,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U063,B004,BHMS,Bharati Vidyapeeth Homoeopathic Medical College,Private,Maharashtra,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U064,B005,BUMS,Aligarh Muslim University,Central,Uttar Pradesh,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U065,B005,BUMS,Jamia Hamdard,Deemed,Delhi,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U066,B005,BUMS,National Institute of Unani Medicine,Deemed,Karnataka,Entrance,NEET UG,10+2 (BiPC),5.5 Years
+U067,B006,B.Sc. Nursing,AIIMS New Delhi,Institute of National Importance,Delhi,Entrance,AIIMS B.Sc. Nursing Entrance / Applicable Admission Process,10+2 (BiPC),4 Years
+U068,B006,B.Sc. Nursing,"Christian Medical College, Vellore",Private,Tamil Nadu,Entrance,College Entrance,10+2 (BiPC),4 Years
+U069,B006,B.Sc. Nursing,Rajkumari Amrit Kaur College of Nursing,Government,Delhi,Entrance,Merit / University Admission,10+2 (BiPC),4 Years
+U070,B007,B.Pharm,Jamia Hamdard,Deemed,Delhi,Entrance,CUET / University Admission,10+2 (BiPC),4 Years
+U071,B007,B.Pharm,JSS College of Pharmacy,Private,Karnataka,Merit / Entrance,University Admission,10+2 (BiPC),4 Years
+U072,B007,B.Pharm,Manipal College of Pharmaceutical Sciences,Private,Karnataka,Entrance,University Admission,10+2 (BiPC),4 Years
+U073,B008,Pharm.D,Manipal College of Pharmaceutical Sciences,Private,Karnataka,Entrance,University Admission,10+2 (BiPC),6 Years
+U074,B008,Pharm.D,JSS College of Pharmacy,Private,Karnataka,Merit / Entrance,University Admission,10+2 (BiPC),6 Years
+U075,B008,Pharm.D,Sri Ramachandra Institute,Deemed,Tamil Nadu,Entrance,University Admission,10+2 (BiPC),6 Years
+U076,B009,Bachelor of Physiotherapy (BPT),CMC Vellore,Private,Tamil Nadu,Entrance,College Entrance,10+2 (BiPC),4.5 Years
+U077,B009,Bachelor of Physiotherapy (BPT),Manipal Academy of Higher Education,Deemed,Karnataka,Entrance,MET,10+2 (BiPC),4.5 Years
+U078,B009,Bachelor of Physiotherapy (BPT),SRM Institute of Science and Technology,Private,Tamil Nadu,Entrance,University Admission,10+2 (BiPC),4.5 Years
+U079,B010,B.Sc. Biotechnology,VIT University,Private,Tamil Nadu,Merit,Merit,10+2 (BiPC),3 Years
+U080,B010,B.Sc. Biotechnology,Amity University,Private,Uttar Pradesh,Merit,Merit,10+2 (BiPC),3 Years
+U081,B010,B.Sc. Biotechnology,Lovely Professional University,Private,Punjab,Entrance,LPUNEST / Merit,10+2 (BiPC),3 Years
+University_ID,Course_ID,Course_Name,University_Name,University_Type,State,Admission_Mode,Entrance_Exam,Eligibility,Duration
+U082,B011,B.Sc. Microbiology,St. Xavier's College,Autonomous,Maharashtra,Merit,Merit,10+2 (BiPC),3 Years
+U083,B011,B.Sc. Microbiology,Loyola College,Autonomous,Tamil Nadu,Merit,Merit,10+2 (BiPC),3 Years
+U084,B011,B.Sc. Microbiology,Christ University,Private,Karnataka,Entrance,University Entrance,10+2 (BiPC),3 Years
+U085,B012,B.Sc. Biochemistry,University of Madras,State,Tamil Nadu,Merit,Merit,10+2 (BiPC),3 Years
+U086,B012,B.Sc. Biochemistry,VIT University,Private,Tamil Nadu,Merit,Merit,10+2 (BiPC),3 Years
+U087,B012,B.Sc. Biochemistry,Christ University,Private,Karnataka,Entrance,University Entrance,10+2 (BiPC),3 Years
+U088,B013,B.Sc. Genetics,VIT University,Private,Tamil Nadu,Merit,Merit,10+2 (BiPC),3 Years
+U089,B013,B.Sc. Genetics,Amity University,Private,Uttar Pradesh,Merit,Merit,10+2 (BiPC),3 Years
+U090,B013,B.Sc. Genetics,Lovely Professional University,Private,Punjab,Entrance,LPUNEST / Merit,10+2 (BiPC),3 Years
+U091,B014,B.Sc. Zoology,Banaras Hindu University,Central,Uttar Pradesh,Entrance,CUET UG,10+2 (BiPC),3 Years
+U092,B014,B.Sc. Zoology,University of Delhi,Central,Delhi,Entrance,CUET UG,10+2 (BiPC),3 Years
+U093,B014,B.Sc. Zoology,Osmania University,State,Telangana,Merit,Merit,10+2 (BiPC),3 Years
+U094,B015,B.Sc. Botany,Banaras Hindu University,Central,Uttar Pradesh,Entrance,CUET UG,10+2 (BiPC),3 Years
+U095,B015,B.Sc. Botany,Andhra University,State,Andhra Pradesh,Merit,Merit,10+2 (BiPC),3 Years
+U096,B015,B.Sc. Botany,Osmania University,State,Telangana,Merit,Merit,10+2 (BiPC),3 Years
+U097,B016,B.Sc. Agriculture,Acharya N.G. Ranga Agricultural University,State,Andhra Pradesh,Entrance,ICAR AIEEA / State Counselling,10+2 (BiPC),4 Years
+U098,B016,B.Sc. Agriculture,Tamil Nadu Agricultural University,State,Tamil Nadu,Merit / Entrance,ICAR AIEEA,10+2 (BiPC),4 Years
+U099,B016,B.Sc. Agriculture,Punjab Agricultural University,State,Punjab,Entrance,ICAR AIEEA,10+2 (BiPC),4 Years
+U100,B017,B.Sc. Horticulture,Dr. YSR Horticultural University,State,Andhra Pradesh,Entrance,State Counselling,10+2 (BiPC),4 Years
+U101,B017,B.Sc. Horticulture,Tamil Nadu Agricultural University,State,Tamil Nadu,Merit / Entrance,ICAR AIEEA,10+2 (BiPC),4 Years
+U102,B017,B.Sc. Horticulture,University of Horticultural Sciences,State,Karnataka,Entrance,State Counselling,10+2 (BiPC),4 Years
+U103,B018,B.V.Sc. & Animal Husbandry,Sri Venkateswara Veterinary University,State,Andhra Pradesh,Entrance,NEET UG / State Counselling,10+2 (BiPC),5.5 Years
+U104,B018,B.V.Sc. & Animal Husbandry,Tamil Nadu Veterinary and Animal Sciences University,State,Tamil Nadu,Entrance,NEET UG / State Counselling,10+2 (BiPC),5.5 Years
+U105,B018,B.V.Sc. & Animal Husbandry,Guru Angad Dev Veterinary and Animal Sciences University,State,Punjab,Entrance,NEET UG / State Counselling,10+2 (BiPC),5.5 Years
+U106,B019,B.Sc. Forensic Science,National Forensic Sciences University,Central,Gujarat,Entrance,University Entrance,10+2 (BiPC),3 Years
+U107,B019,B.Sc. Forensic Science,Amity University,Private,Uttar Pradesh,Entrance,University Entrance,10+2 (BiPC),3 Years
+U108,B019,B.Sc. Forensic Science,Lovely Professional University,Private,Punjab,Entrance,LPUNEST / Merit,10+2 (BiPC),3 Years
+U109,B020,B.Sc. Food Technology,National Institute of Food Technology Entrepreneurship and Management (NIFTEM),Institute of National Importance,Haryana,Entrance,CUET UG,10+2 (BiPC),4 Years
+U110,B020,B.Sc. Food Technology,CFTRI (Affiliated Programs),Government,Karnataka,Entrance,University Admission,10+2 (BiPC),4 Years
+U111,B020,B.Sc. Food Technology,SRM Institute of Science and Technology,Private,Tamil Nadu,Entrance,University Entrance,10+2 (BiPC),4 Years
+University_ID,Course_ID,Course_Name,University_Name,University_Type,State,Admission_Mode,Entrance_Exam,Eligibility,Duration
+U112,B021,B.Sc. Nutrition & Dietetics,Lady Irwin College,Government,Delhi,Merit / Entrance,CUET UG,10+2 (BiPC),3 Years
+U113,B021,B.Sc. Nutrition & Dietetics,Mount Carmel College,Autonomous,Karnataka,Merit,Merit,10+2 (BiPC),3 Years
+U114,B021,B.Sc. Nutrition & Dietetics,Avinashilingam Institute for Home Science and Higher Education for Women,Deemed,Tamil Nadu,Merit / Entrance,University Admission,10+2 (BiPC),3 Years
+U115,B022,B.Sc. Medical Laboratory Technology (MLT),Manipal Academy of Higher Education,Deemed,Karnataka,Entrance,MET,10+2 (BiPC),3 Years
+U116,B022,B.Sc. Medical Laboratory Technology (MLT),SRM Institute of Science and Technology,Private,Tamil Nadu,Entrance,University Admission,10+2 (BiPC),3 Years
+U117,B022,B.Sc. Medical Laboratory Technology (MLT),"Christian Medical College, Vellore",Private,Tamil Nadu,Entrance,College Entrance,10+2 (BiPC),3 Years
+U118,B023,B.Sc. Radiology & Imaging Technology,Manipal Academy of Higher Education,Deemed,Karnataka,Entrance,MET,10+2 (BiPC),3 Years
+U119,B023,B.Sc. Radiology & Imaging Technology,SRM Institute of Science and Technology,Private,Tamil Nadu,Entrance,University Admission,10+2 (BiPC),3 Years
+U120,B023,B.Sc. Radiology & Imaging Technology,"Christian Medical College, Vellore",Private,Tamil Nadu,Entrance,College Entrance,10+2 (BiPC),3 Years
+U121,B024,B.Sc. Operation Theatre Technology (OTT),Manipal Academy of Higher Education,Deemed,Karnataka,Entrance,MET,10+2 (BiPC),3 Years
+U122,B024,B.Sc. Operation Theatre Technology (OTT),SRM Institute of Science and Technology,Private,Tamil Nadu,Entrance,University Admission,10+2 (BiPC),3 Years
+U123,B024,B.Sc. Operation Theatre Technology (OTT),"Christian Medical College, Vellore",Private,Tamil Nadu,Entrance,College Entrance,10+2 (BiPC),3 Years
+U124,B025,B.Sc. Optometry,LV Prasad Eye Institute (Affiliated Programs),Private,Telangana,Merit / Entrance,Institute Admission,10+2 (BiPC),4 Years
+U125,B025,B.Sc. Optometry,Manipal Academy of Higher Education,Deemed,Karnataka,Entrance,MET,10+2 (BiPC),4 Years
+U126,B025,B.Sc. Optometry,Sankara Nethralaya Academy,Private,Tamil Nadu,Entrance,Institute Admission,10+2 (BiPC),4 Years
